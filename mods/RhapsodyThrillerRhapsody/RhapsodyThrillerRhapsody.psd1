@@ -4,5 +4,4 @@
     Category    = 'Hero'
     Group       = 'rhapsody/base'
     Added       = '2026-11-13'
-    Badge       = 'test'
 }
