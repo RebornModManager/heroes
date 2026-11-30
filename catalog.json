@@ -1,6 +1,6 @@
 {
     "schema":  1,
-    "generated":  "2026-11-30T15:07:09+01:00",
+    "generated":  "2026-11-30T16:46:00+01:00",
     "repo":  "RebornModManager/heroes",
     "icons":  {
                   "asset":  "icons.zip",
@@ -10133,8 +10133,8 @@
                                    "zip":  {
                                                "asset":  "VoodooJesterPainkiller.zip",
                                                "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/VoodooJesterPainkiller.zip",
-                                               "size":  9790156,
-                                               "sha256":  "8e25f95c3a4224411f8bb43e8f4b009e7202d74b02bef1f81da37fc7edb929e6"
+                                               "size":  9790012,
+                                               "sha256":  "7cbf7d126f7ddf92aff9f53620eaa2a178c9a7771bce67a30848e1b88531fb89"
                                            },
                                    "preview":  {
                                                    "asset":  "VoodooJesterPainkiller.html",
@@ -10143,8 +10143,8 @@
                                                    "sha256":  "6033a09a7401e548d2c3a522825ae63472639f670c7581753b46b69b9e684b40"
                                                }
                                },
-                     "source_sha256":  "98d02a0b392b0329ab5a4891424cdcc4b137a77172f28d35f32b58dfb79f4a4d",
-                     "updated":  "2026-11-23"
+                     "source_sha256":  "a42ddf82fbb64340b5cdbf069c5c46fe4d71d587bd061dc06a8277b5fb6194cb",
+                     "updated":  "2026-11-30"
                  },
                  {
                      "id":  "VoodooJesterSiamWarrior",
