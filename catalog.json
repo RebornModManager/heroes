@@ -1,6 +1,6 @@
 {
     "schema":  1,
-    "generated":  "2026-11-30T17:37:45+01:00",
+    "generated":  "2026-11-30T19:04:45+01:00",
     "repo":  "RebornModManager/heroes",
     "icons":  {
                   "asset":  "icons.zip",
@@ -3086,7 +3086,7 @@
                      "category":  "Hero",
                      "type":  "",
                      "group":  "empath/base",
-                     "badge":  "test",
+                     "badge":  "",
                      "tested":  "",
                      "added":  "2026-11-26",
                      "patch":  false,
@@ -4931,12 +4931,12 @@
                                    "preview":  {
                                                    "asset":  "KlanxShamrockKlanx.html",
                                                    "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/KlanxShamrockKlanx.html",
-                                                   "size":  7840188,
-                                                   "sha256":  "21cf67e9637ff85d034c2fcc0abd12c1af0a4d33ca56dde1f9f5f24eeb1c2fb8"
+                                                   "size":  7860229,
+                                                   "sha256":  "59b2db873bb63f9e08d2dd1f92af2ff1a32dd70c070ef0f113d335f6e6ff69f9"
                                                }
                                },
-                     "source_sha256":  "1152597f3dd0c623c454b216d0661fb31287bae5b65a47578124cb96b74b5191",
-                     "updated":  "2026-11-23"
+                     "source_sha256":  "f474246dfc0fc54dd19735a9766517da85005996ffd56108184241fcb0084fce",
+                     "updated":  "2026-11-30"
                  },
                  {
                      "id":  "KlanxSkyPirate",
