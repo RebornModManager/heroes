@@ -1,12 +1,12 @@
 {
     "schema":  1,
-    "generated":  "2026-11-30T19:04:45+01:00",
+    "generated":  "2026-11-30T21:24:55+01:00",
     "repo":  "RebornModManager/heroes",
     "icons":  {
                   "asset":  "icons.zip",
                   "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/icons.zip",
-                  "size":  9293673,
-                  "sha256":  "9c0fca947b4154d90f4063fe4464b128ba84ca6657d599da7b613d45bda213f8"
+                  "size":  9321649,
+                  "sha256":  "1556cdceb6dc42590d8611a01ace13e8a953fcf9a0baad6574f91798b04110fe"
               },
     "mods":  [
                  {
@@ -72,6 +72,37 @@
                      "updated":  "2026-11-23"
                  },
                  {
+                     "id":  "AlunaEmeraldPrincess",
+                     "kind":  "heroes",
+                     "name":  "Aluna - The Emerald Princess",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "aluna/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-11-30",
+                     "patch":  false,
+                     "psd1":  "mods/AlunaEmeraldPrincess/AlunaEmeraldPrincess.psd1",
+                     "icon":  "mods/AlunaEmeraldPrincess/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "AlunaEmeraldPrincess.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/AlunaEmeraldPrincess.zip",
+                                               "size":  30703298,
+                                               "sha256":  "f5983ee5f4559c3d4e3c86832133662285e98a019dc6f4d9c1f273f68ee36c34"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "AlunaEmeraldPrincess.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/AlunaEmeraldPrincess.html",
+                                                   "size":  26800828,
+                                                   "sha256":  "927bc0989391954c430514da8da751be07679c78d8955fbf4b09cdb39fa2d8f4"
+                                               }
+                               },
+                     "source_sha256":  "203f34c5639a66a7db694502c22b0acc3902b788e0e7e216f62cf0ab4b5a1b16",
+                     "updated":  "2026-11-30"
+                 },
+                 {
                      "id":  "AlunaRedRidingHood",
                      "kind":  "heroes",
                      "name":  "Aluna - Red Riding Hood",
@@ -101,6 +132,68 @@
                                },
                      "source_sha256":  "c0f1d8ecbb0ccc00b64d6e366ca6ca020d2b673dc51deac035f6dce9cfa3fbe6",
                      "updated":  "2026-11-23"
+                 },
+                 {
+                     "id":  "AlunaSantaBaby",
+                     "kind":  "heroes",
+                     "name":  "Aluna - Santa Baby",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "aluna/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-11-30",
+                     "patch":  false,
+                     "psd1":  "mods/AlunaSantaBaby/AlunaSantaBaby.psd1",
+                     "icon":  "mods/AlunaSantaBaby/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "AlunaSantaBaby.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/AlunaSantaBaby.zip",
+                                               "size":  8994681,
+                                               "sha256":  "11130532da42616c262c77306c6238f776b5fa10d70749757e71ebce6f43a68f"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "AlunaSantaBaby.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/AlunaSantaBaby.html",
+                                                   "size":  17165657,
+                                                   "sha256":  "61df34472cd7392da00b180f2263fbcc70ead4d62572d2d5a924045d810fe14b"
+                                               }
+                               },
+                     "source_sha256":  "cf562ff6c23187a76b03b76eb7328b9426976f94885dce35af95446ac5d34e33",
+                     "updated":  "2026-11-30"
+                 },
+                 {
+                     "id":  "AlunaStardust",
+                     "kind":  "heroes",
+                     "name":  "Aluna - Stardust",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "aluna/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-11-30",
+                     "patch":  false,
+                     "psd1":  "mods/AlunaStardust/AlunaStardust.psd1",
+                     "icon":  "mods/AlunaStardust/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "AlunaStardust.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/AlunaStardust.zip",
+                                               "size":  9453689,
+                                               "sha256":  "999bbd8783de3ac72a6a1da0c083cae32490b6aa72d8dbcb808434fdb2705dcb"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "AlunaStardust.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/AlunaStardust.html",
+                                                   "size":  18981518,
+                                                   "sha256":  "7734145a577cc285f31b9eb04cefcac77aeaa94277653d0d8d9e9f7d47da9e98"
+                                               }
+                               },
+                     "source_sha256":  "9b8a3455e3af271f47ba743b23a12819250b12eaaecadad94f6d5c455c5b9494",
+                     "updated":  "2026-11-30"
                  },
                  {
                      "id":  "AmunRaFusionRa",
