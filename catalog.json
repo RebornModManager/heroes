@@ -1,12 +1,12 @@
 {
     "schema":  1,
-    "generated":  "2026-12-01T22:08:04+01:00",
+    "generated":  "2026-12-01T22:31:59+01:00",
     "repo":  "RebornModManager/heroes",
     "icons":  {
                   "asset":  "icons.zip",
                   "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/icons.zip",
-                  "size":  9358430,
-                  "sha256":  "a2092964a8257c2810648ded0a2ab7528f19e4a3903c9bc624f7bd9b353218f8"
+                  "size":  9396006,
+                  "sha256":  "59050f674c5923eb64f3753d8645d550bae159ea0d1e637a3e39a6ed71f2f5ed"
               },
     "mods":  [
                  {
@@ -5993,6 +5993,37 @@
                      "updated":  "2026-11-25"
                  },
                  {
+                     "id":  "MartyrGrimmsMedic",
+                     "kind":  "heroes",
+                     "name":  "Martyr - Grimm\u0027s Medic",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "martyr/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-01",
+                     "patch":  false,
+                     "psd1":  "mods/MartyrGrimmsMedic/MartyrGrimmsMedic.psd1",
+                     "icon":  "mods/MartyrGrimmsMedic/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "MartyrGrimmsMedic.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/MartyrGrimmsMedic.zip",
+                                               "size":  9896319,
+                                               "sha256":  "3e6d0e6f047a7acbe992214ad2fc4b00b69bd25aeb9f8e97ec0ee7d3b9273522"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "MartyrGrimmsMedic.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/MartyrGrimmsMedic.html",
+                                                   "size":  19973345,
+                                                   "sha256":  "27054863e35463a092361065c319cf1b025e3ec3b3b6778e758c14238b4f944b"
+                                               }
+                               },
+                     "source_sha256":  "38b51ff41a3df8d3beccaa740d4d2b20409663b10ffb4e802d6ef29d324fd0f2",
+                     "updated":  "2026-12-01"
+                 },
+                 {
                      "id":  "MartyrSisterDeath",
                      "kind":  "heroes",
                      "name":  "Martyr - Sister Death",
@@ -6010,8 +6041,8 @@
                                    "zip":  {
                                                "asset":  "MartyrSisterDeath.zip",
                                                "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/MartyrSisterDeath.zip",
-                                               "size":  9651153,
-                                               "sha256":  "c09a1d6eda07c1a46f05f8ffc2f042d2808eabf03c9d6ae5b82dc994d7acd43b"
+                                               "size":  9652558,
+                                               "sha256":  "293cd3ba1b20fd3bea5f5327a417002585f1cdd087986f3ff085bd3e7fcb5610"
                                            },
                                    "preview":  {
                                                    "asset":  "MartyrSisterDeath.html",
@@ -6020,8 +6051,101 @@
                                                    "sha256":  "f7b0f5cce72187da5cdb99541ed3909f788c59cdb6ac5ae07afbd9df294d058b"
                                                }
                                },
-                     "source_sha256":  "c52532f7dcbf1d02e7b07669ccd6c7299475624cfe9ecd63d9a2a51c810e3bac",
-                     "updated":  "2026-11-23"
+                     "source_sha256":  "28cfaacb2bd269632b9da3a0beb21f3ff13eb1ff7a752e60fa7b6bf60fd7266a",
+                     "updated":  "2026-12-01"
+                 },
+                 {
+                     "id":  "MartyrSisterMartyr",
+                     "kind":  "heroes",
+                     "name":  "Martyr - Sister Martyr",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "martyr/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-01",
+                     "patch":  false,
+                     "psd1":  "mods/MartyrSisterMartyr/MartyrSisterMartyr.psd1",
+                     "icon":  "mods/MartyrSisterMartyr/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "MartyrSisterMartyr.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/MartyrSisterMartyr.zip",
+                                               "size":  8926621,
+                                               "sha256":  "0472cff1b07e499a0056ac0977d59a02b844ea0daab09ffdc3c19c85365acd48"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "MartyrSisterMartyr.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/MartyrSisterMartyr.html",
+                                                   "size":  14680045,
+                                                   "sha256":  "0a4c9c48722e83cb51ecaaae6d183fac7fd830726fcbbabfb5a760881ee7009d"
+                                               }
+                               },
+                     "source_sha256":  "8c4a2ff056911ef50330cb2c964394ba06e09b8fe20fae9dbf67f39aff4ccc18",
+                     "updated":  "2026-12-01"
+                 },
+                 {
+                     "id":  "MartyrTangseng",
+                     "kind":  "heroes",
+                     "name":  "Martyr - Tangseng",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "martyr/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-01",
+                     "patch":  false,
+                     "psd1":  "mods/MartyrTangseng/MartyrTangseng.psd1",
+                     "icon":  "mods/MartyrTangseng/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "MartyrTangseng.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/MartyrTangseng.zip",
+                                               "size":  10159945,
+                                               "sha256":  "86b120017fb5dcf3d8baf2fa50b7dbb463796d72653697c50cc57f29dee48172"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "MartyrTangseng.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/MartyrTangseng.html",
+                                                   "size":  18056472,
+                                                   "sha256":  "caba74450509d2446b3958bdbff7e0056d39e6f526457471bbd8dd2fad280776"
+                                               }
+                               },
+                     "source_sha256":  "d0659a469923af5f4e4bccd1c9f6e830ad448f795c021fada8b04cfc96bfa0ae",
+                     "updated":  "2026-12-01"
+                 },
+                 {
+                     "id":  "MartyrUnum",
+                     "kind":  "heroes",
+                     "name":  "Martyr - Unum",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "martyr/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-01",
+                     "patch":  false,
+                     "psd1":  "mods/MartyrUnum/MartyrUnum.psd1",
+                     "icon":  "mods/MartyrUnum/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "MartyrUnum.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/MartyrUnum.zip",
+                                               "size":  8427595,
+                                               "sha256":  "240f6ed67ebb0323552c1f965e3828abf7513d85daf7e5303d8657de5d73b30c"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "MartyrUnum.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/MartyrUnum.html",
+                                                   "size":  15145895,
+                                                   "sha256":  "ad726cc737ea6c059e9e60de7bb7bebeb05cfcc25ca4b7d5d15342c70db8336d"
+                                               }
+                               },
+                     "source_sha256":  "dbdab7ded01c1f6ff3d831e765f62ec8d6ce2bd0efa30ac577241186a898f8e0",
+                     "updated":  "2026-12-01"
                  },
                  {
                      "id":  "MasterOfArmsCommandos",
