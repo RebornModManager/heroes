@@ -1,12 +1,12 @@
 {
     "schema":  1,
-    "generated":  "2026-11-30T21:24:55+01:00",
+    "generated":  "2026-12-01T22:08:04+01:00",
     "repo":  "RebornModManager/heroes",
     "icons":  {
                   "asset":  "icons.zip",
                   "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/icons.zip",
-                  "size":  9321649,
-                  "sha256":  "1556cdceb6dc42590d8611a01ace13e8a953fcf9a0baad6574f91798b04110fe"
+                  "size":  9358430,
+                  "sha256":  "a2092964a8257c2810648ded0a2ab7528f19e4a3903c9bc624f7bd9b353218f8"
               },
     "mods":  [
                  {
@@ -4195,6 +4195,99 @@
                      "updated":  "2026-11-23"
                  },
                  {
+                     "id":  "GladiatorAllHellsAngel",
+                     "kind":  "heroes",
+                     "name":  "Gladiator - All Hells Angel",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "gladiator/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-01",
+                     "patch":  false,
+                     "psd1":  "mods/GladiatorAllHellsAngel/GladiatorAllHellsAngel.psd1",
+                     "icon":  "mods/GladiatorAllHellsAngel/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "GladiatorAllHellsAngel.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/GladiatorAllHellsAngel.zip",
+                                               "size":  11047410,
+                                               "sha256":  "197fec18ea6e57a4cde96ecdf3d9f1c3cf5f9f5f6cb20c2b90a0de084c13845a"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "GladiatorAllHellsAngel.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/GladiatorAllHellsAngel.html",
+                                                   "size":  16282703,
+                                                   "sha256":  "ce28994f4bed6046730e7935b9c7896d213ae39ab2e973a90a5c91a8c70e7400"
+                                               }
+                               },
+                     "source_sha256":  "3cc3c13cbdbd3a5fb7775f58f4767cdd5302d2b68cfc5caf6da3b9c5e6f19a26",
+                     "updated":  "2026-12-01"
+                 },
+                 {
+                     "id":  "GladiatorArctos",
+                     "kind":  "heroes",
+                     "name":  "Gladiator - Arctos",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "gladiator/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-01",
+                     "patch":  false,
+                     "psd1":  "mods/GladiatorArctos/GladiatorArctos.psd1",
+                     "icon":  "mods/GladiatorArctos/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "GladiatorArctos.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/GladiatorArctos.zip",
+                                               "size":  11811663,
+                                               "sha256":  "3001a29c4f7ed19edeb10ee0b81b3fa93de02e5c5dddaf8a10727b63fb389193"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "GladiatorArctos.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/GladiatorArctos.html",
+                                                   "size":  16153899,
+                                                   "sha256":  "4a4da14ebe6776b487e90c5b00ae5f34352f7c096dcddcd658a6e5ccc45c364d"
+                                               }
+                               },
+                     "source_sha256":  "5b79975da6a7c30bca54d362896e43fbf812a2faf8ba4a4a7ced7bfe88b7b505",
+                     "updated":  "2026-12-01"
+                 },
+                 {
+                     "id":  "GladiatorGladiusBeardicus",
+                     "kind":  "heroes",
+                     "name":  "Gladiator - Gladius Beardicus",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "gladiator/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-01",
+                     "patch":  false,
+                     "psd1":  "mods/GladiatorGladiusBeardicus/GladiatorGladiusBeardicus.psd1",
+                     "icon":  "mods/GladiatorGladiusBeardicus/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "GladiatorGladiusBeardicus.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/GladiatorGladiusBeardicus.zip",
+                                               "size":  9943354,
+                                               "sha256":  "bdb3818942c1832d15c4798294c1832e42bdc53d40ef13d49b83a689823bbee9"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "GladiatorGladiusBeardicus.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/GladiatorGladiusBeardicus.html",
+                                                   "size":  13670643,
+                                                   "sha256":  "7510ed10b34ed7220aed33b761ee0484ef61094aa0fb7ebc66ae9f1cd6927d4d"
+                                               }
+                               },
+                     "source_sha256":  "e1eef83448b7ac69380ac6a64e9d44e5dcc447a4b99c0edaab33d6845f1f5820",
+                     "updated":  "2026-12-01"
+                 },
+                 {
                      "id":  "GladiatorKusanagi",
                      "kind":  "heroes",
                      "name":  "Gladiator - Kusanagi",
@@ -4224,6 +4317,37 @@
                                },
                      "source_sha256":  "3ddd88de5542202e0365b321ccd6c5e0e556a25fde620cb01114e2169449118d",
                      "updated":  "2026-11-23"
+                 },
+                 {
+                     "id":  "GladiatorRiftshardsGladiator",
+                     "kind":  "heroes",
+                     "name":  "Gladiator - Riftshards Gladiator",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "gladiator/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-01",
+                     "patch":  false,
+                     "psd1":  "mods/GladiatorRiftshardsGladiator/GladiatorRiftshardsGladiator.psd1",
+                     "icon":  "mods/GladiatorRiftshardsGladiator/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "GladiatorRiftshardsGladiator.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/GladiatorRiftshardsGladiator.zip",
+                                               "size":  23029676,
+                                               "sha256":  "82d19a26f45c3dd59046309d79203295c9bf12916acd66c372805a1c6abcada6"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "GladiatorRiftshardsGladiator.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/GladiatorRiftshardsGladiator.html",
+                                                   "size":  21255268,
+                                                   "sha256":  "91dc48c9ddb59752c3385550cc9d87684fa3a80e7ea52512c1b9b729ae101480"
+                                               }
+                               },
+                     "source_sha256":  "12d4d3c7c9c9d1009615df5890ab1171fedd9d20b6c2be1d7f86a2ece5934765",
+                     "updated":  "2026-12-01"
                  },
                  {
                      "id":  "GravekeeperPixelkeeper",
