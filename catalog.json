@@ -1,12 +1,12 @@
 {
     "schema":  1,
-    "generated":  "2026-12-01T22:31:59+01:00",
+    "generated":  "2026-12-02T22:36:07+01:00",
     "repo":  "RebornModManager/heroes",
     "icons":  {
                   "asset":  "icons.zip",
                   "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/icons.zip",
-                  "size":  9396006,
-                  "sha256":  "59050f674c5923eb64f3753d8645d550bae159ea0d1e637a3e39a6ed71f2f5ed"
+                  "size":  9513828,
+                  "sha256":  "0b6d93834f7fbd8528e91866b0e07182ecb216822a50f4e0d38595cb14459899"
               },
     "mods":  [
                  {
@@ -1434,6 +1434,130 @@
                                },
                      "source_sha256":  "7642ef02ce31f49149ae704b991da6ee3f05ed57dc75f7c584f1afa45989e932",
                      "updated":  "2026-11-23"
+                 },
+                 {
+                     "id":  "ChipperArcticHarrier",
+                     "kind":  "heroes",
+                     "name":  "Chipper - Arctic Harrier",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "chipper/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-02",
+                     "patch":  false,
+                     "psd1":  "mods/ChipperArcticHarrier/ChipperArcticHarrier.psd1",
+                     "icon":  "mods/ChipperArcticHarrier/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "ChipperArcticHarrier.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/ChipperArcticHarrier.zip",
+                                               "size":  10318946,
+                                               "sha256":  "3132170abb9658eac317516fb8714a3b59e6e28f0eeae5a7221f55a6fe470a97"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "ChipperArcticHarrier.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/ChipperArcticHarrier.html",
+                                                   "size":  14931357,
+                                                   "sha256":  "a5dd9913db20673229f9dd92200611aea6ac195299730aee99028ee6111f49a8"
+                                               }
+                               },
+                     "source_sha256":  "9f611174d403684cb45914c6534f6c5f2ea24f2a13caab72722b3aea50d6243b",
+                     "updated":  "2026-12-02"
+                 },
+                 {
+                     "id":  "ChipperChiprelStrikeSquad",
+                     "kind":  "heroes",
+                     "name":  "Chipper - Chiprel Strike Squad",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "chipper/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-02",
+                     "patch":  false,
+                     "psd1":  "mods/ChipperChiprelStrikeSquad/ChipperChiprelStrikeSquad.psd1",
+                     "icon":  "mods/ChipperChiprelStrikeSquad/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "ChipperChiprelStrikeSquad.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/ChipperChiprelStrikeSquad.zip",
+                                               "size":  7991156,
+                                               "sha256":  "d7865ac56a222292c77d3ee264e82fc79a10031a819847e11cabdc9351000388"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "ChipperChiprelStrikeSquad.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/ChipperChiprelStrikeSquad.html",
+                                                   "size":  13839053,
+                                                   "sha256":  "702c98095f09b1138216653c191e727863bd0111bf496b61b600395a153e0775"
+                                               }
+                               },
+                     "source_sha256":  "fb1b7dfa90a1f610573019810146a548f8e764bd2f80fb564f70e3b161668eda",
+                     "updated":  "2026-12-02"
+                 },
+                 {
+                     "id":  "ChipperDredger",
+                     "kind":  "heroes",
+                     "name":  "Chipper - Dredger",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "chipper/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-02",
+                     "patch":  false,
+                     "psd1":  "mods/ChipperDredger/ChipperDredger.psd1",
+                     "icon":  "mods/ChipperDredger/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "ChipperDredger.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/ChipperDredger.zip",
+                                               "size":  26409820,
+                                               "sha256":  "77072150b2517d5fe264d8aa8e20d5213dce62102b321eee38e4435b7c40aee8"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "ChipperDredger.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/ChipperDredger.html",
+                                                   "size":  35655490,
+                                                   "sha256":  "bf77f3c24db1aff6a68e9a2111f41d25bb0bc1e08348cf9dbd67326d28f1f789"
+                                               }
+                               },
+                     "source_sha256":  "13ab5e80c2f50b00f00b09f0605153b410a6a9d17224ca0c2e8c660a52bacca8",
+                     "updated":  "2026-12-02"
+                 },
+                 {
+                     "id":  "ChipperMrChipper",
+                     "kind":  "heroes",
+                     "name":  "Chipper - Mr. Chipper",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "chipper/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-02",
+                     "patch":  false,
+                     "psd1":  "mods/ChipperMrChipper/ChipperMrChipper.psd1",
+                     "icon":  "mods/ChipperMrChipper/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "ChipperMrChipper.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/ChipperMrChipper.zip",
+                                               "size":  9133935,
+                                               "sha256":  "4628313561efc4a884d2a4e1f58a1be0107a5e53c0def0f40981e153578adb76"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "ChipperMrChipper.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/ChipperMrChipper.html",
+                                                   "size":  15955182,
+                                                   "sha256":  "37972db654b01f8c1228d383756394c403ac0c576442f8129d3df3c4b22e465f"
+                                               }
+                               },
+                     "source_sha256":  "f55c587d925a3ce7807ace39fc1ccf7778462de7637268c580a1cb3c2043139a",
+                     "updated":  "2026-12-02"
                  },
                  {
                      "id":  "ChronosChristmas",
@@ -7357,6 +7481,99 @@
                      "updated":  "2026-11-23"
                  },
                  {
+                     "id":  "PestilenceCarrionBeetle",
+                     "kind":  "heroes",
+                     "name":  "Pestilence - Carrion Beetle",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "pestilence/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-02",
+                     "patch":  false,
+                     "psd1":  "mods/PestilenceCarrionBeetle/PestilenceCarrionBeetle.psd1",
+                     "icon":  "mods/PestilenceCarrionBeetle/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "PestilenceCarrionBeetle.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/PestilenceCarrionBeetle.zip",
+                                               "size":  8915312,
+                                               "sha256":  "d913a1ea17c70f349a7feb055bb11c2df1e704923e240e39e4dba436d74d3f48"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "PestilenceCarrionBeetle.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/PestilenceCarrionBeetle.html",
+                                                   "size":  16194017,
+                                                   "sha256":  "817d8d9c05af5b8df726a4c33f607c51ed0c5807738e113bd1ce87f126badc1a"
+                                               }
+                               },
+                     "source_sha256":  "0625ba3cf056d24c8fc0e17538cf71550605c2b019d3af2a820a30ea20f4b23b",
+                     "updated":  "2026-12-02"
+                 },
+                 {
+                     "id":  "PestilenceInvaderPestilence",
+                     "kind":  "heroes",
+                     "name":  "Pestilence - Invader Pestilence",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "pestilence/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-02",
+                     "patch":  false,
+                     "psd1":  "mods/PestilenceInvaderPestilence/PestilenceInvaderPestilence.psd1",
+                     "icon":  "mods/PestilenceInvaderPestilence/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "PestilenceInvaderPestilence.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/PestilenceInvaderPestilence.zip",
+                                               "size":  10232229,
+                                               "sha256":  "8699bb57c315db677ca43239505983b04d7bd51bcb963bfc86e473535d3b07c3"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "PestilenceInvaderPestilence.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/PestilenceInvaderPestilence.html",
+                                                   "size":  13511736,
+                                                   "sha256":  "a6f74efeb556d8b26f5b984f99f0e9c569830c83e94a48469609b5e0947bce0b"
+                                               }
+                               },
+                     "source_sha256":  "dc3c962a3b285580ada9c4128f72a5cd0c4b707a7489248d2d2ce314b5b56e6e",
+                     "updated":  "2026-12-02"
+                 },
+                 {
+                     "id":  "PestilenceLadybugPestilence",
+                     "kind":  "heroes",
+                     "name":  "Pestilence - Ladybug Pestilence",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "pestilence/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-02",
+                     "patch":  false,
+                     "psd1":  "mods/PestilenceLadybugPestilence/PestilenceLadybugPestilence.psd1",
+                     "icon":  "mods/PestilenceLadybugPestilence/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "PestilenceLadybugPestilence.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/PestilenceLadybugPestilence.zip",
+                                               "size":  7775430,
+                                               "sha256":  "0e39aa320e411b763f0f33ea3826b49e7c1ac61efb0db68fd927119a44b3e5d6"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "PestilenceLadybugPestilence.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/PestilenceLadybugPestilence.html",
+                                                   "size":  11742286,
+                                                   "sha256":  "42c3823c57c613046e4627ac1d785de91565eaca873f375487cfadf9c8c2c6b3"
+                                               }
+                               },
+                     "source_sha256":  "2aa008fbe416b5e1aef24535ef7a3ed219758d59d0e71fc83cececa87d1bde4a",
+                     "updated":  "2026-12-02"
+                 },
+                 {
                      "id":  "PestilenceMisfitPesti",
                      "kind":  "heroes",
                      "name":  "Pestilence - Misfit Pesti",
@@ -7417,6 +7634,37 @@
                                },
                      "source_sha256":  "c6f2e0671546593a9bc695c31be684c6581533416ac30433d42b827a2e57445a",
                      "updated":  "2026-11-23"
+                 },
+                 {
+                     "id":  "PestilenceScourgeTrooper",
+                     "kind":  "heroes",
+                     "name":  "Pestilence - Scourge Trooper",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "pestilence/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-02",
+                     "patch":  false,
+                     "psd1":  "mods/PestilenceScourgeTrooper/PestilenceScourgeTrooper.psd1",
+                     "icon":  "mods/PestilenceScourgeTrooper/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "PestilenceScourgeTrooper.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/PestilenceScourgeTrooper.zip",
+                                               "size":  10473135,
+                                               "sha256":  "3a32a06a3911cb56c31ce4a8af99e6e4e024be9c80e0643abf087da7fd0c0c4b"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "PestilenceScourgeTrooper.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/PestilenceScourgeTrooper.html",
+                                                   "size":  17118695,
+                                                   "sha256":  "b8cb5c26ba0c5540a01453f1e09b5881fb9a632e5fc8fe0e2d448eaa59ceceef"
+                                               }
+                               },
+                     "source_sha256":  "8cec65bed17596e1803927993167c7605590aae504b82cbec4fc84353d986f08",
+                     "updated":  "2026-12-02"
                  },
                  {
                      "id":  "PharaohAscension",
@@ -7822,6 +8070,130 @@
                      "updated":  "2026-11-23"
                  },
                  {
+                     "id":  "ProphetBlindProphet",
+                     "kind":  "heroes",
+                     "name":  "Prophet - The Blind Prophet",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "prophet/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-02",
+                     "patch":  false,
+                     "psd1":  "mods/ProphetBlindProphet/ProphetBlindProphet.psd1",
+                     "icon":  "mods/ProphetBlindProphet/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "ProphetBlindProphet.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/ProphetBlindProphet.zip",
+                                               "size":  10208420,
+                                               "sha256":  "2ab19d8e15a2361ecfc4a549c54d6313b252f681f629f0857ee9a4467b800211"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "ProphetBlindProphet.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/ProphetBlindProphet.html",
+                                                   "size":  37922213,
+                                                   "sha256":  "66394901d15cab913127b6295efc9575c84020174daecbf0e2c735c5d0e76b82"
+                                               }
+                               },
+                     "source_sha256":  "58b9182d8b8f9f24a851522f849e48894b47816c224a8b90dde812a55f992283",
+                     "updated":  "2026-12-02"
+                 },
+                 {
+                     "id":  "ProphetDynasty",
+                     "kind":  "heroes",
+                     "name":  "Prophet - Dynasty",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "prophet/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-02",
+                     "patch":  false,
+                     "psd1":  "mods/ProphetDynasty/ProphetDynasty.psd1",
+                     "icon":  "mods/ProphetDynasty/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "ProphetDynasty.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/ProphetDynasty.zip",
+                                               "size":  11526987,
+                                               "sha256":  "a01552af0cc86e68c39aabd5a8f44a1dc5b1c16ccc99722f8a75689db013942c"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "ProphetDynasty.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/ProphetDynasty.html",
+                                                   "size":  20184270,
+                                                   "sha256":  "007521d544830e37355894c8a47a7028b7d5a9eca7489c2526cb633cb9bb8c98"
+                                               }
+                               },
+                     "source_sha256":  "6193e0b3309891cdf12cc3bb0031849b4f3514f75026bcf8cf98c9587e9141d1",
+                     "updated":  "2026-12-02"
+                 },
+                 {
+                     "id":  "ProphetProphetPrince",
+                     "kind":  "heroes",
+                     "name":  "Prophet - Prophet Prince",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "prophet/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-02",
+                     "patch":  false,
+                     "psd1":  "mods/ProphetProphetPrince/ProphetProphetPrince.psd1",
+                     "icon":  "mods/ProphetProphetPrince/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "ProphetProphetPrince.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/ProphetProphetPrince.zip",
+                                               "size":  11382816,
+                                               "sha256":  "78330346353145158a15753c0cfa2b2f85c6d2926b802262b36f59c535850581"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "ProphetProphetPrince.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/ProphetProphetPrince.html",
+                                                   "size":  22196708,
+                                                   "sha256":  "6f2971e9d01c08f01fa42c7586bb09395df6adce95f2967b94bd0e7518acc723"
+                                               }
+                               },
+                     "source_sha256":  "a7182e6127369fcce82caf6a664ff4c86e4961af0cc85ab5a2cbf82f405f5d09",
+                     "updated":  "2026-12-02"
+                 },
+                 {
+                     "id":  "ProphetSerpentProphet",
+                     "kind":  "heroes",
+                     "name":  "Prophet - Serpent Prophet",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "prophet/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-02",
+                     "patch":  false,
+                     "psd1":  "mods/ProphetSerpentProphet/ProphetSerpentProphet.psd1",
+                     "icon":  "mods/ProphetSerpentProphet/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "ProphetSerpentProphet.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/ProphetSerpentProphet.zip",
+                                               "size":  10174639,
+                                               "sha256":  "1cc5782d560b69cad00f3a7eb2f4c5d32eebd27b6d450e6b798ee878a0119e01"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "ProphetSerpentProphet.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/ProphetSerpentProphet.html",
+                                                   "size":  13531786,
+                                                   "sha256":  "923613b98b1123d7c53ca029251713b71ca0fc2760a155eb9a35c7654ae5eab3"
+                                               }
+                               },
+                     "source_sha256":  "73b23a33fd8334d1c196e940ca43ea38d283cfec1d509eeb901cfbca4d673eb9",
+                     "updated":  "2026-12-02"
+                 },
+                 {
                      "id":  "ProphetTrickster",
                      "kind":  "heroes",
                      "name":  "Prophet - Trickster",
@@ -7851,6 +8223,37 @@
                                },
                      "source_sha256":  "5c61fff5cd2f56368414b648bc48908bcdb18effd5eb67817f3b70a68289b16e",
                      "updated":  "2026-11-23"
+                 },
+                 {
+                     "id":  "ProphetVermilionBird",
+                     "kind":  "heroes",
+                     "name":  "Prophet - Vermilion Bird",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "prophet/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-02",
+                     "patch":  false,
+                     "psd1":  "mods/ProphetVermilionBird/ProphetVermilionBird.psd1",
+                     "icon":  "mods/ProphetVermilionBird/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "ProphetVermilionBird.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/ProphetVermilionBird.zip",
+                                               "size":  10981208,
+                                               "sha256":  "d13acb501139817ede5ac0f411f656157a6ffc02f346b2d7478a4c87214bbdf1"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "ProphetVermilionBird.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/ProphetVermilionBird.html",
+                                                   "size":  17203463,
+                                                   "sha256":  "d0e24fd181494da743b8342cdc512e0d3de8fc6e965a51d4c86464bf2de12c4d"
+                                               }
+                               },
+                     "source_sha256":  "1044bef27126c57d50451977ff2835a4aaacc242833d7c1ea5114bb279cdfb08",
+                     "updated":  "2026-12-02"
                  },
                  {
                      "id":  "PuppetMasterDalang",
