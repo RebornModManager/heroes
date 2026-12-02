@@ -1,6 +1,6 @@
 {
     "schema":  1,
-    "generated":  "2026-12-02T22:36:07+01:00",
+    "generated":  "2026-12-02T22:41:21+01:00",
     "repo":  "RebornModManager/heroes",
     "icons":  {
                   "asset":  "icons.zip",
@@ -7653,17 +7653,17 @@
                                    "zip":  {
                                                "asset":  "PestilenceScourgeTrooper.zip",
                                                "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/PestilenceScourgeTrooper.zip",
-                                               "size":  10473135,
-                                               "sha256":  "3a32a06a3911cb56c31ce4a8af99e6e4e024be9c80e0643abf087da7fd0c0c4b"
+                                               "size":  10400038,
+                                               "sha256":  "170267f8bd9d630a6dc7c2d71e58f3602011af6a4e8dd050b347831d23a2870c"
                                            },
                                    "preview":  {
                                                    "asset":  "PestilenceScourgeTrooper.html",
                                                    "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/PestilenceScourgeTrooper.html",
-                                                   "size":  17118695,
-                                                   "sha256":  "b8cb5c26ba0c5540a01453f1e09b5881fb9a632e5fc8fe0e2d448eaa59ceceef"
+                                                   "size":  17054011,
+                                                   "sha256":  "7d5212065c4ea14385661bb0591550c07ee4a2840fa2666e6db59e5409f7352a"
                                                }
                                },
-                     "source_sha256":  "8cec65bed17596e1803927993167c7605590aae504b82cbec4fc84353d986f08",
+                     "source_sha256":  "32678d061c408a31cf1b12cba898f18b2ebe327e2d049fc2cc54ae83c5403c49",
                      "updated":  "2026-12-02"
                  },
                  {
