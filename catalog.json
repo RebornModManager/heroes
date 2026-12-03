@@ -1,12 +1,12 @@
 {
     "schema":  1,
-    "generated":  "2026-12-02T22:41:21+01:00",
+    "generated":  "2026-12-03T17:18:39+01:00",
     "repo":  "RebornModManager/heroes",
     "icons":  {
                   "asset":  "icons.zip",
                   "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/icons.zip",
-                  "size":  9513828,
-                  "sha256":  "0b6d93834f7fbd8528e91866b0e07182ecb216822a50f4e0d38595cb14459899"
+                  "size":  9654513,
+                  "sha256":  "feb03b291502dbb075f9b1c365c37ac98b06dccad6f0b5382bde74eba70cff48"
               },
     "mods":  [
                  {
@@ -4846,6 +4846,68 @@
                      "updated":  "2026-11-23"
                  },
                  {
+                     "id":  "HellbringerArimaneThePitLord",
+                     "kind":  "heroes",
+                     "name":  "Hellbringer - Arimane the Pit Lord",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "hellbringer/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-03",
+                     "patch":  false,
+                     "psd1":  "mods/HellbringerArimaneThePitLord/HellbringerArimaneThePitLord.psd1",
+                     "icon":  "mods/HellbringerArimaneThePitLord/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "HellbringerArimaneThePitLord.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/HellbringerArimaneThePitLord.zip",
+                                               "size":  11898932,
+                                               "sha256":  "b6a2aff1d283ccdef59fb4a02830ca47ba5d3411cd95a5245babc44ac8e88855"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "HellbringerArimaneThePitLord.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/HellbringerArimaneThePitLord.html",
+                                                   "size":  22657359,
+                                                   "sha256":  "8559f764e44d0ced6c0264318bb418d38dc0e7f2fa4a7fc2a7151f8d8c1b79e3"
+                                               }
+                               },
+                     "source_sha256":  "f6634e19519e99d1e618cf30ed1cc365d1ba7f625b7b59d490b89896207083c7",
+                     "updated":  "2026-12-03"
+                 },
+                 {
+                     "id":  "HellbringerBattlebringer",
+                     "kind":  "heroes",
+                     "name":  "Hellbringer - Battlebringer",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "hellbringer/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-03",
+                     "patch":  false,
+                     "psd1":  "mods/HellbringerBattlebringer/HellbringerBattlebringer.psd1",
+                     "icon":  "mods/HellbringerBattlebringer/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "HellbringerBattlebringer.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/HellbringerBattlebringer.zip",
+                                               "size":  10732000,
+                                               "sha256":  "431c4b7a3097a8322302a174af3464c4e6f9edd12b450d5d1d7e6a85e563fad8"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "HellbringerBattlebringer.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/HellbringerBattlebringer.html",
+                                                   "size":  17914499,
+                                                   "sha256":  "00fa7c6893c5cff91a53243902270f689667cd2ead16e37ae0adcdeedaea39f9"
+                                               }
+                               },
+                     "source_sha256":  "d8767223f587b2371741152cf0d5352993fbc66b68e2fe6e76c50837742b61ff",
+                     "updated":  "2026-12-03"
+                 },
+                 {
                      "id":  "HellbringerElementbringer",
                      "kind":  "heroes",
                      "name":  "Hellbringer - Elementbringer",
@@ -5557,6 +5619,161 @@
                                },
                      "source_sha256":  "f3d61bca0f1367b05d544996795b9b8e25af6a144104f1d42452a5e532b64e60",
                      "updated":  "2026-11-23"
+                 },
+                 {
+                     "id":  "LodestoneHeap",
+                     "kind":  "heroes",
+                     "name":  "Lodestone - Heap",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "lodestone/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-03",
+                     "patch":  false,
+                     "psd1":  "mods/LodestoneHeap/LodestoneHeap.psd1",
+                     "icon":  "mods/LodestoneHeap/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "LodestoneHeap.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/LodestoneHeap.zip",
+                                               "size":  10935930,
+                                               "sha256":  "e9cfde029edd01a311e315523cee4bf1c92287755b6a7b97af4f077d66b0336f"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "LodestoneHeap.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/LodestoneHeap.html",
+                                                   "size":  17937823,
+                                                   "sha256":  "aa2bb75814db095d345d100d019518fb704a2b3b483765af72d6e0b4c955f1ed"
+                                               }
+                               },
+                     "source_sha256":  "7869bf7b548ca1abcb2c70bc5976d1019876849fb4c16558a90ff7deaf6e770e",
+                     "updated":  "2026-12-03"
+                 },
+                 {
+                     "id":  "LodestonePenitentLodestone",
+                     "kind":  "heroes",
+                     "name":  "Lodestone - Penitent Lodestone",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "lodestone/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-03",
+                     "patch":  false,
+                     "psd1":  "mods/LodestonePenitentLodestone/LodestonePenitentLodestone.psd1",
+                     "icon":  "mods/LodestonePenitentLodestone/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "LodestonePenitentLodestone.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/LodestonePenitentLodestone.zip",
+                                               "size":  16011896,
+                                               "sha256":  "382535fe8e644fbce0bd57242f8e32e4a68c5ce2fc6d127edee4564af4a28438"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "LodestonePenitentLodestone.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/LodestonePenitentLodestone.html",
+                                                   "size":  23915433,
+                                                   "sha256":  "6e196bda4f8baf9e5e290439c5235daedd41bb07b1e828e454dd712a4fb0c308"
+                                               }
+                               },
+                     "source_sha256":  "2589f7afd59e9bbde830c88893fe926789473b455367bad9abf5c92fc7034084",
+                     "updated":  "2026-12-03"
+                 },
+                 {
+                     "id":  "LodestoneShrapnel",
+                     "kind":  "heroes",
+                     "name":  "Lodestone - Shrapnel",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "lodestone/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-03",
+                     "patch":  false,
+                     "psd1":  "mods/LodestoneShrapnel/LodestoneShrapnel.psd1",
+                     "icon":  "mods/LodestoneShrapnel/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "LodestoneShrapnel.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/LodestoneShrapnel.zip",
+                                               "size":  9815776,
+                                               "sha256":  "5caae82c81f5e7f5537e910c651dc9ca315ccf521a16207654336eb8213710f9"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "LodestoneShrapnel.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/LodestoneShrapnel.html",
+                                                   "size":  15963307,
+                                                   "sha256":  "bff77d3f1c41ed165d8b6f9a48403b3df0accbc79a36ae7eb814bb6dd13d7340"
+                                               }
+                               },
+                     "source_sha256":  "337d69af9b0c882e8c8787acdbd08b31ed58ecc7333cfb4749f76d3abec71b49",
+                     "updated":  "2026-12-03"
+                 },
+                 {
+                     "id":  "LodestoneStrawManLodestone",
+                     "kind":  "heroes",
+                     "name":  "Lodestone - Straw Man Lodestone",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "lodestone/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-03",
+                     "patch":  false,
+                     "psd1":  "mods/LodestoneStrawManLodestone/LodestoneStrawManLodestone.psd1",
+                     "icon":  "mods/LodestoneStrawManLodestone/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "LodestoneStrawManLodestone.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/LodestoneStrawManLodestone.zip",
+                                               "size":  11568812,
+                                               "sha256":  "0f011fdc9f7a9b83564c8572e39ddc4076e24f9fb61305850e9220ef4bf43066"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "LodestoneStrawManLodestone.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/LodestoneStrawManLodestone.html",
+                                                   "size":  14412530,
+                                                   "sha256":  "d12750e9d1e4a054ac7d8ccccca61d04729486b1f5b16723519306c4c95a15ee"
+                                               }
+                               },
+                     "source_sha256":  "8e9a7581124ac26e396085a98adc78a01bf664f0d7cf59c59a3203de86c2a70a",
+                     "updated":  "2026-12-03"
+                 },
+                 {
+                     "id":  "LodestoneTumbler",
+                     "kind":  "heroes",
+                     "name":  "Lodestone - Tumbler",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "lodestone/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-03",
+                     "patch":  false,
+                     "psd1":  "mods/LodestoneTumbler/LodestoneTumbler.psd1",
+                     "icon":  "mods/LodestoneTumbler/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "LodestoneTumbler.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/LodestoneTumbler.zip",
+                                               "size":  11490055,
+                                               "sha256":  "cd309977c288280a5945e9eea0593435ffb2182ac440bd0ce9b8189f9cfaa851"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "LodestoneTumbler.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/LodestoneTumbler.html",
+                                                   "size":  26088746,
+                                                   "sha256":  "b1fe9b42853a3fde0b4951c1498d8ea018b00c1fec28266520e293468bbc8b18"
+                                               }
+                               },
+                     "source_sha256":  "9f357b936e79b093cc17f85db8fba5c34238a912f7a32fc10b0894484a4c7223",
+                     "updated":  "2026-12-03"
                  },
                  {
                      "id":  "LordSalforisBlackwal",
@@ -7884,6 +8101,37 @@
                      "updated":  "2026-11-23"
                  },
                  {
+                     "id":  "PredatorALPHAPredator",
+                     "kind":  "heroes",
+                     "name":  "Predator - ALPHA Predator",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "predator/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-03",
+                     "patch":  false,
+                     "psd1":  "mods/PredatorALPHAPredator/PredatorALPHAPredator.psd1",
+                     "icon":  "mods/PredatorALPHAPredator/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "PredatorALPHAPredator.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/PredatorALPHAPredator.zip",
+                                               "size":  8681202,
+                                               "sha256":  "c67d611ba639c3794d56e63674734fc6be5d3bd53233e04d9aabdb2d1e1838f3"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "PredatorALPHAPredator.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/PredatorALPHAPredator.html",
+                                                   "size":  16321816,
+                                                   "sha256":  "a52b8323b99e0538940f82b1013caefdf8d565cccc132a22e931141d8cb80de0"
+                                               }
+                               },
+                     "source_sha256":  "28a4a994f44f029891276530ffb1110c82c488016c800b4dc60f089dc669c483",
+                     "updated":  "2026-12-03"
+                 },
+                 {
                      "id":  "PredatorBeast",
                      "kind":  "heroes",
                      "name":  "Predator - Beast",
@@ -7977,6 +8225,37 @@
                      "updated":  "2026-11-23"
                  },
                  {
+                     "id":  "PredatorKhonKeanPredator",
+                     "kind":  "heroes",
+                     "name":  "Predator - Khon Kean Predator",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "predator/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-03",
+                     "patch":  false,
+                     "psd1":  "mods/PredatorKhonKeanPredator/PredatorKhonKeanPredator.psd1",
+                     "icon":  "mods/PredatorKhonKeanPredator/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "PredatorKhonKeanPredator.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/PredatorKhonKeanPredator.zip",
+                                               "size":  9513880,
+                                               "sha256":  "7747425f15ad2d1c7184327314fb3829fec5f975e7b09c30bb37a9e78a4cc6cd"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "PredatorKhonKeanPredator.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/PredatorKhonKeanPredator.html",
+                                                   "size":  19329876,
+                                                   "sha256":  "a13f5f346866742315de0b702088da828fa5b33d035a80e06681d8862c24deaa"
+                                               }
+                               },
+                     "source_sha256":  "caed8c0aa87e360ac8ea813d06e25b698aa53b3b3caf05b038a3c4e0ba7ff27d",
+                     "updated":  "2026-12-03"
+                 },
+                 {
                      "id":  "PredatorNightmare",
                      "kind":  "heroes",
                      "name":  "Predator - Nightmare",
@@ -8006,6 +8285,99 @@
                                },
                      "source_sha256":  "35fc046ff3e70c6c9cbf5f54478da7676d36b3bf86cf62b834c8b0b56e21185e",
                      "updated":  "2026-11-23"
+                 },
+                 {
+                     "id":  "PredatorPredaTori",
+                     "kind":  "heroes",
+                     "name":  "Predator - Preda Tori",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "predator/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-03",
+                     "patch":  false,
+                     "psd1":  "mods/PredatorPredaTori/PredatorPredaTori.psd1",
+                     "icon":  "mods/PredatorPredaTori/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "PredatorPredaTori.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/PredatorPredaTori.zip",
+                                               "size":  9314799,
+                                               "sha256":  "cbc28968ebdfd056e26c7a1bd5187977ed0f2381cc93169807c9cfac5a4ab6aa"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "PredatorPredaTori.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/PredatorPredaTori.html",
+                                                   "size":  17885260,
+                                                   "sha256":  "1cad5d64f29cba10fd383ab2e78bbe44b6158d7f22c033fe15a2b69e5e0a34d4"
+                                               }
+                               },
+                     "source_sha256":  "9c8a62d0e27cdddf0b174256ca7eb0d34f0d6fa3ddd3a526ec9031340fb1eaa9",
+                     "updated":  "2026-12-03"
+                 },
+                 {
+                     "id":  "PredatorRiftPredator",
+                     "kind":  "heroes",
+                     "name":  "Predator - Rift Predator",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "predator/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-03",
+                     "patch":  false,
+                     "psd1":  "mods/PredatorRiftPredator/PredatorRiftPredator.psd1",
+                     "icon":  "mods/PredatorRiftPredator/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "PredatorRiftPredator.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/PredatorRiftPredator.zip",
+                                               "size":  9487001,
+                                               "sha256":  "60b03c56c0a9150b09ca3d4cc774811cc221d0f5bc906bf4a01d1469b63cdfe6"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "PredatorRiftPredator.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/PredatorRiftPredator.html",
+                                                   "size":  14973708,
+                                                   "sha256":  "832129ecaa44c0f56812d04c9e186adc69fb9d63f0596a6cf291170f55729d60"
+                                               }
+                               },
+                     "source_sha256":  "9f2f0c6b111768af1d6b7688bd770cf4fbb2754467934df1fa7631d6db842304",
+                     "updated":  "2026-12-03"
+                 },
+                 {
+                     "id":  "PredatorSaviorPredator",
+                     "kind":  "heroes",
+                     "name":  "Predator - Savior Predator",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "predator/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-03",
+                     "patch":  false,
+                     "psd1":  "mods/PredatorSaviorPredator/PredatorSaviorPredator.psd1",
+                     "icon":  "mods/PredatorSaviorPredator/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "PredatorSaviorPredator.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/PredatorSaviorPredator.zip",
+                                               "size":  9383596,
+                                               "sha256":  "5463a5f300e2046a668b9a94a4a46096003de5b184cb5d9d31db1e4ca174a8e5"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "PredatorSaviorPredator.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/PredatorSaviorPredator.html",
+                                                   "size":  16057016,
+                                                   "sha256":  "239a49c0ef04c8f43d66b0d9b2fc3ecf589c1afcfcf5a60f5c3a3f9f7b98f8d7"
+                                               }
+                               },
+                     "source_sha256":  "56cc72c49a4d12fe83eb44b985c859646f6eceeaed7e86c97d8affc8ac3a1dfa",
+                     "updated":  "2026-12-03"
                  },
                  {
                      "id":  "PrisonerRune",
@@ -9186,6 +9558,37 @@
                      "updated":  "2026-11-23"
                  },
                  {
+                     "id":  "RiptideDeepSeaRiptide",
+                     "kind":  "heroes",
+                     "name":  "Riptide - Deep Sea Riptide",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "riptide/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-03",
+                     "patch":  false,
+                     "psd1":  "mods/RiptideDeepSeaRiptide/RiptideDeepSeaRiptide.psd1",
+                     "icon":  "mods/RiptideDeepSeaRiptide/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "RiptideDeepSeaRiptide.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/RiptideDeepSeaRiptide.zip",
+                                               "size":  17935150,
+                                               "sha256":  "53765aff56c8656750b596bd15c5b92ff18d00e61ae0a138f9411ae362f7e38b"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "RiptideDeepSeaRiptide.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/RiptideDeepSeaRiptide.html",
+                                                   "size":  18505762,
+                                                   "sha256":  "872d22560592f069f19e3e3f41350702c2405265aad0b62ef576ada750d3b717"
+                                               }
+                               },
+                     "source_sha256":  "94124e582a8f99240061ab9cb74e3db90383c1d2dfc9635c72da3dd10568e794",
+                     "updated":  "2026-12-03"
+                 },
+                 {
                      "id":  "RiptideMechaMermaid",
                      "kind":  "heroes",
                      "name":  "Riptide - Mecha Mermaid",
@@ -9215,6 +9618,68 @@
                                },
                      "source_sha256":  "52e23148ef791706c66137b02c6a603365bb526fe939e2ac8e2b3a3dcfb601b4",
                      "updated":  "2026-11-23"
+                 },
+                 {
+                     "id":  "RiptideToxin",
+                     "kind":  "heroes",
+                     "name":  "Riptide - Toxin",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "riptide/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-03",
+                     "patch":  false,
+                     "psd1":  "mods/RiptideToxin/RiptideToxin.psd1",
+                     "icon":  "mods/RiptideToxin/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "RiptideToxin.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/RiptideToxin.zip",
+                                               "size":  11209939,
+                                               "sha256":  "4bbe7d67ba40a82c3e9def41aec081e249d4089d61233597f473a5910299131d"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "RiptideToxin.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/RiptideToxin.html",
+                                                   "size":  19812055,
+                                                   "sha256":  "d472d9c2adccd5d6b6af23591f94b444bf20f64414532ecca657292def691127"
+                                               }
+                               },
+                     "source_sha256":  "c23ea91ec41e11ebfdd6d4af19e87418f055fe7e1b8ff9ff956dd9322f8140b0",
+                     "updated":  "2026-12-03"
+                 },
+                 {
+                     "id":  "RiptideYuletide",
+                     "kind":  "heroes",
+                     "name":  "Riptide - Yuletide",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "riptide/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-03",
+                     "patch":  false,
+                     "psd1":  "mods/RiptideYuletide/RiptideYuletide.psd1",
+                     "icon":  "mods/RiptideYuletide/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "RiptideYuletide.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/RiptideYuletide.zip",
+                                               "size":  21232051,
+                                               "sha256":  "3b105508f77e1969e0fd46ebbad5742f8d9e69a397f00dc8051b27d0e18c789f"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "RiptideYuletide.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/RiptideYuletide.html",
+                                                   "size":  17615529,
+                                                   "sha256":  "f8dc45f4e86cd8a8b83ea4f315d47cfd44c8f69906bef1852bb3d2e48c936a7b"
+                                               }
+                               },
+                     "source_sha256":  "13f639de75442da6fe6c691ebe06c7f307f97d2d45f13230d45bddb991ad4b63",
+                     "updated":  "2026-12-03"
                  },
                  {
                      "id":  "SandWraithBlightWraith",
