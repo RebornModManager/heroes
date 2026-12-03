@@ -1,6 +1,6 @@
 {
     "schema":  1,
-    "generated":  "2026-12-03T17:18:39+01:00",
+    "generated":  "2026-12-03T22:01:55+01:00",
     "repo":  "RebornModManager/heroes",
     "icons":  {
                   "asset":  "icons.zip",
@@ -5762,8 +5762,8 @@
                                    "zip":  {
                                                "asset":  "LodestoneTumbler.zip",
                                                "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/LodestoneTumbler.zip",
-                                               "size":  11490055,
-                                               "sha256":  "cd309977c288280a5945e9eea0593435ffb2182ac440bd0ce9b8189f9cfaa851"
+                                               "size":  11490056,
+                                               "sha256":  "ba0d6d35beedbb8d466a6fc3f509861f321939fb2ad51f6156777c2674573883"
                                            },
                                    "preview":  {
                                                    "asset":  "LodestoneTumbler.html",
@@ -5772,7 +5772,7 @@
                                                    "sha256":  "b1fe9b42853a3fde0b4951c1498d8ea018b00c1fec28266520e293468bbc8b18"
                                                }
                                },
-                     "source_sha256":  "9f357b936e79b093cc17f85db8fba5c34238a912f7a32fc10b0894484a4c7223",
+                     "source_sha256":  "bd982cff756cb2b17e8b92da01dfd45dcc8e28edd23d5cf67cbbd8648bf18e4f",
                      "updated":  "2026-12-03"
                  },
                  {
