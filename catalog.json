@@ -1,6 +1,6 @@
 {
     "schema":  1,
-    "generated":  "2026-12-03T23:05:19+01:00",
+    "generated":  "2026-12-03T23:14:03+01:00",
     "repo":  "RebornModManager/heroes",
     "icons":  {
                   "asset":  "icons.zip",
@@ -7173,7 +7173,7 @@
                  {
                      "id":  "NightHoundWildcat",
                      "kind":  "heroes",
-                     "name":  "NightHound - Wildcat",
+                     "name":  "Night Hound - Wildcat",
                      "description":  "Hero skin mod.",
                      "category":  "Hero",
                      "type":  "",
