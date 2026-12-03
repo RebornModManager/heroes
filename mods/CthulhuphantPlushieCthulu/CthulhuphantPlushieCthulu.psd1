@@ -4,5 +4,4 @@
     Category    = 'Hero'
     Group       = 'cthulhuphant/base'
     Added       = '2026-11-14'
-    Badge       = 'test'
 }
