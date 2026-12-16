@@ -1,6 +1,6 @@
 {
     "schema":  1,
-    "generated":  "2026-12-16T20:31:11+01:00",
+    "generated":  "2026-12-16T20:40:39+01:00",
     "repo":  "RebornModManager/heroes",
     "icons":  {
                   "asset":  "icons.zip",
@@ -1536,7 +1536,7 @@
                      "category":  "Hero",
                      "type":  "",
                      "group":  "chipper/base",
-                     "badge":  "test",
+                     "badge":  "",
                      "tested":  "",
                      "added":  "2026-12-02",
                      "patch":  false,
@@ -8232,7 +8232,7 @@
                      "category":  "Hero",
                      "type":  "",
                      "group":  "predator/base",
-                     "badge":  "test",
+                     "badge":  "",
                      "tested":  "",
                      "added":  "2026-12-03",
                      "patch":  false,
