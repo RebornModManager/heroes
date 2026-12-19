@@ -1,6 +1,6 @@
 {
     "schema":  1,
-    "generated":  "2026-12-19T23:01:32+01:00",
+    "generated":  "2026-12-19T23:08:14+01:00",
     "repo":  "RebornModManager/heroes",
     "icons":  {
                   "asset":  "icons.zip",
@@ -3334,7 +3334,7 @@
                      "category":  "Hero",
                      "type":  "",
                      "group":  "empath/base",
-                     "badge":  "test",
+                     "badge":  "",
                      "tested":  "",
                      "added":  "2026-11-26",
                      "patch":  false,
