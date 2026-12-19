@@ -4,5 +4,4 @@
     Category    = 'Hero'
     Group       = 'chronos/base'
     Added       = '2026-11-14'
-    Badge       = 'test'
 }
