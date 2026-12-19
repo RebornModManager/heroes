@@ -1,12 +1,12 @@
 {
     "schema":  1,
-    "generated":  "2026-12-19T14:39:49+01:00",
+    "generated":  "2026-12-19T14:48:08+01:00",
     "repo":  "RebornModManager/heroes",
     "icons":  {
                   "asset":  "icons.zip",
                   "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/icons.zip",
-                  "size":  9654513,
-                  "sha256":  "feb03b291502dbb075f9b1c365c37ac98b06dccad6f0b5382bde74eba70cff48"
+                  "size":  9646290,
+                  "sha256":  "904deeb791e678fce243304798994450526483d1233e6b48725c62ad9a51c074"
               },
     "mods":  [
                  {
@@ -5619,37 +5619,6 @@
                                },
                      "source_sha256":  "f3d61bca0f1367b05d544996795b9b8e25af6a144104f1d42452a5e532b64e60",
                      "updated":  "2026-11-23"
-                 },
-                 {
-                     "id":  "LodestoneHeap",
-                     "kind":  "heroes",
-                     "name":  "Lodestone - Heap",
-                     "description":  "Hero skin mod.",
-                     "category":  "Hero",
-                     "type":  "",
-                     "group":  "lodestone/base",
-                     "badge":  "test",
-                     "tested":  "",
-                     "added":  "2026-12-03",
-                     "patch":  false,
-                     "psd1":  "mods/LodestoneHeap/LodestoneHeap.psd1",
-                     "icon":  "mods/LodestoneHeap/icon.dds",
-                     "files":  {
-                                   "zip":  {
-                                               "asset":  "LodestoneHeap.zip",
-                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/LodestoneHeap.zip",
-                                               "size":  10935930,
-                                               "sha256":  "e9cfde029edd01a311e315523cee4bf1c92287755b6a7b97af4f077d66b0336f"
-                                           },
-                                   "preview":  {
-                                                   "asset":  "LodestoneHeap.html",
-                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/LodestoneHeap.html",
-                                                   "size":  17937823,
-                                                   "sha256":  "aa2bb75814db095d345d100d019518fb704a2b3b483765af72d6e0b4c955f1ed"
-                                               }
-                               },
-                     "source_sha256":  "7869bf7b548ca1abcb2c70bc5976d1019876849fb4c16558a90ff7deaf6e770e",
-                     "updated":  "2026-12-03"
                  },
                  {
                      "id":  "LodestonePenitentLodestone",
