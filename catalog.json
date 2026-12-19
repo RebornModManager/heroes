@@ -1,6 +1,6 @@
 {
     "schema":  1,
-    "generated":  "2026-12-19T22:54:08+01:00",
+    "generated":  "2026-12-19T22:56:01+01:00",
     "repo":  "RebornModManager/heroes",
     "icons":  {
                   "asset":  "icons.zip",
@@ -1381,7 +1381,7 @@
                      "category":  "Hero",
                      "type":  "",
                      "group":  "bushwack/base",
-                     "badge":  "test",
+                     "badge":  "",
                      "tested":  "",
                      "added":  "2026-11-27",
                      "patch":  false,
