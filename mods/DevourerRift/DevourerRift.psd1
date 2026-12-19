@@ -4,5 +4,4 @@
     Category    = 'Hero'
     Group       = 'devourer/base'
     Added       = '2026-11-16'
-    Badge       = 'test'
 }
