@@ -4,5 +4,4 @@
     Category    = 'Hero'
     Group       = 'gladiator/base'
     Added       = '2026-12-01'
-    Badge       = 'test'
 }

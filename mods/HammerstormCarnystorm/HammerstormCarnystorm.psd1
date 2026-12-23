@@ -4,5 +4,4 @@
     Category    = 'Hero'
     Group       = 'hammerstorm/base'
     Added       = '2026-11-09'
-    Badge       = 'test'
 }
