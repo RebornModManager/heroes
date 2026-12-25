@@ -1,6 +1,6 @@
 {
     "schema":  1,
-    "generated":  "2026-12-25T18:10:14+01:00",
+    "generated":  "2026-12-25T18:10:34+01:00",
     "repo":  "RebornModManager/heroes",
     "icons":  {
                   "asset":  "icons.zip",
@@ -1846,7 +1846,7 @@
                      "category":  "Hero",
                      "type":  "",
                      "group":  "chronos/base",
-                     "badge":  "test",
+                     "badge":  "",
                      "tested":  "",
                      "added":  "2026-11-14",
                      "patch":  false,
