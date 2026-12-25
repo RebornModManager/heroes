@@ -1,6 +1,6 @@
 {
     "schema":  1,
-    "generated":  "2026-12-25T17:56:55+01:00",
+    "generated":  "2026-12-25T18:10:14+01:00",
     "repo":  "RebornModManager/heroes",
     "icons":  {
                   "asset":  "icons.zip",
@@ -5628,7 +5628,7 @@
                      "category":  "Hero",
                      "type":  "",
                      "group":  "lodestone/base",
-                     "badge":  "test",
+                     "badge":  "",
                      "tested":  "",
                      "added":  "2026-12-03",
                      "patch":  false,
@@ -10030,7 +10030,7 @@
                      "category":  "Hero",
                      "type":  "",
                      "group":  "silhouette/base",
-                     "badge":  "test",
+                     "badge":  "",
                      "tested":  "",
                      "added":  "2026-11-16",
                      "patch":  false,
