@@ -1,6 +1,6 @@
 {
     "schema":  1,
-    "generated":  "2026-12-26T00:49:55+01:00",
+    "generated":  "2026-12-26T01:11:59+01:00",
     "repo":  "RebornModManager/heroes",
     "icons":  {
                   "asset":  "icons.zip",
@@ -4450,7 +4450,7 @@
                      "category":  "Hero",
                      "type":  "",
                      "group":  "gladiator/base",
-                     "badge":  "test",
+                     "badge":  "bug",
                      "tested":  "",
                      "added":  "2026-12-01",
                      "patch":  false,
