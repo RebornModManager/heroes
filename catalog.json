@@ -1,6 +1,6 @@
 {
     "schema":  1,
-    "generated":  "2026-12-26T01:11:59+01:00",
+    "generated":  "2026-12-26T19:06:09+01:00",
     "repo":  "RebornModManager/heroes",
     "icons":  {
                   "asset":  "icons.zip",
@@ -265,7 +265,7 @@
                      "category":  "Hero",
                      "type":  "",
                      "group":  "amun_ra/base",
-                     "badge":  "test",
+                     "badge":  "",
                      "tested":  "",
                      "added":  "2026-11-17",
                      "patch":  false,
