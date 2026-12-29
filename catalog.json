@@ -1,12 +1,12 @@
 {
     "schema":  1,
-    "generated":  "2026-12-26T19:06:09+01:00",
+    "generated":  "2026-12-29T14:59:32+01:00",
     "repo":  "RebornModManager/heroes",
     "icons":  {
                   "asset":  "icons.zip",
                   "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/icons.zip",
-                  "size":  9646290,
-                  "sha256":  "904deeb791e678fce243304798994450526483d1233e6b48725c62ad9a51c074"
+                  "size":  9782225,
+                  "sha256":  "4bad6cffd2a62c1786c02fa6e1da47cfbb71abdeab4d54a350c10ac9754e3053"
               },
     "mods":  [
                  {
@@ -1558,6 +1558,37 @@
                                },
                      "source_sha256":  "f55c587d925a3ce7807ace39fc1ccf7778462de7637268c580a1cb3c2043139a",
                      "updated":  "2026-12-02"
+                 },
+                 {
+                     "id":  "ChipperWarforged",
+                     "kind":  "heroes",
+                     "name":  "Chipper - Warforged",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "chipper/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/ChipperWarforged/ChipperWarforged.psd1",
+                     "icon":  "mods/ChipperWarforged/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "ChipperWarforged.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/ChipperWarforged.zip",
+                                               "size":  585147,
+                                               "sha256":  "7d185dd50e817c6881ce62ab89aa687cda2389c7ef2ba75cd78823081e0a1454"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "ChipperWarforged.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/ChipperWarforged.html",
+                                                   "size":  25648220,
+                                                   "sha256":  "22dcf05c646d856bd3309d1e92100388aec1ae5b2c81f7790e535ccd96b6a540"
+                                               }
+                               },
+                     "source_sha256":  "77f9fc72f510c6898e5a22304720d2709350662adf17f9efb02f66a1b0427f9a",
+                     "updated":  "2026-12-29"
                  },
                  {
                      "id":  "ChronosChristmas",
@@ -3606,6 +3637,68 @@
                      "updated":  "2026-11-23"
                  },
                  {
+                     "id":  "FlintBoomstickNew",
+                     "kind":  "heroes",
+                     "name":  "Flint Beastwood - Boomstick (New)",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "flint_beastwood/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/FlintBoomstickNew/FlintBoomstickNew.psd1",
+                     "icon":  "mods/FlintBoomstickNew/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "FlintBoomstickNew.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/FlintBoomstickNew.zip",
+                                               "size":  541049,
+                                               "sha256":  "a86637f686387cae68140224e3c0f31828649adae47127ef2aff11347bd00504"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "FlintBoomstickNew.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/FlintBoomstickNew.html",
+                                                   "size":  20051027,
+                                                   "sha256":  "1aec55f67e393e70e97e4c0eab60589b9e43895bda0529a324eeed15869a8250"
+                                               }
+                               },
+                     "source_sha256":  "68a7e7545e3daa3a330bb226868bb3fb35443cf746ef16ddbc15d8ab33ee859b",
+                     "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "FlintDoomstick",
+                     "kind":  "heroes",
+                     "name":  "Flint Beastwood - Doomstick",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "flint_beastwood/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/FlintDoomstick/FlintDoomstick.psd1",
+                     "icon":  "mods/FlintDoomstick/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "FlintDoomstick.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/FlintDoomstick.zip",
+                                               "size":  543906,
+                                               "sha256":  "bb5ee38f826886b4a889b029092a81b350a568e1a78f2cd885c5c2a756ffd4f6"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "FlintDoomstick.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/FlintDoomstick.html",
+                                                   "size":  18107587,
+                                                   "sha256":  "b32ef037265d12bd8a495af910b8727d556f0fa3fd38e1f407602eb2c8dd205d"
+                                               }
+                               },
+                     "source_sha256":  "19c2f3fc701c9f3c6663b117d263ffd9746d29100f9889c2155c4a87aeafa599",
+                     "updated":  "2026-12-29"
+                 },
+                 {
                      "id":  "FlintTheOrWithNoName",
                      "kind":  "heroes",
                      "name":  "Flint Beastwood - The Or With No Name",
@@ -3666,6 +3759,99 @@
                                },
                      "source_sha256":  "f23dd0dbfb17690222e92b783d04990246530b1139e267b939d51d7a2a842f8c",
                      "updated":  "2026-11-23"
+                 },
+                 {
+                     "id":  "FlintTommyTwoGunBurgundy",
+                     "kind":  "heroes",
+                     "name":  "Flint Beastwood - Tommy TwoGun Burgundy",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "flint_beastwood/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/FlintTommyTwoGunBurgundy/FlintTommyTwoGunBurgundy.psd1",
+                     "icon":  "mods/FlintTommyTwoGunBurgundy/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "FlintTommyTwoGunBurgundy.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/FlintTommyTwoGunBurgundy.zip",
+                                               "size":  508910,
+                                               "sha256":  "b943de234edf760e6f3d34ef675b95f4cc7513021d0c61011a694834115912d4"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "FlintTommyTwoGunBurgundy.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/FlintTommyTwoGunBurgundy.html",
+                                                   "size":  23754353,
+                                                   "sha256":  "c5f5e7e27efa45d58033de3fd0cce9cbd192e0f3f28541fb62f78a203c200bc3"
+                                               }
+                               },
+                     "source_sha256":  "a79885f6146a028f405f80c2859a52d88a7e8eb2c9a87daedcecae7ae9fdf29c",
+                     "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "FlintTommyTwoGunClassicNew",
+                     "kind":  "heroes",
+                     "name":  "Flint Beastwood - Tommy TwoGun Classic (New)",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "flint_beastwood/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/FlintTommyTwoGunClassicNew/FlintTommyTwoGunClassicNew.psd1",
+                     "icon":  "mods/FlintTommyTwoGunClassicNew/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "FlintTommyTwoGunClassicNew.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/FlintTommyTwoGunClassicNew.zip",
+                                               "size":  509700,
+                                               "sha256":  "9c08f7bbf06073a0f02c9c88acbe9416cc1b39d136161f156a078dc1dee84085"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "FlintTommyTwoGunClassicNew.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/FlintTommyTwoGunClassicNew.html",
+                                                   "size":  24110825,
+                                                   "sha256":  "0993be66f159d015e7939fd08833443a65a9ff2cb3ffc6ddbf3880aba64dd9ca"
+                                               }
+                               },
+                     "source_sha256":  "5791f6b3da7e5858724b49811b4b9fc85637e64f08e46b73c978ab480bec8d57",
+                     "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "FlintTommyTwoGunGrey",
+                     "kind":  "heroes",
+                     "name":  "Flint Beastwood - Tommy TwoGun Grey",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "flint_beastwood/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/FlintTommyTwoGunGrey/FlintTommyTwoGunGrey.psd1",
+                     "icon":  "mods/FlintTommyTwoGunGrey/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "FlintTommyTwoGunGrey.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/FlintTommyTwoGunGrey.zip",
+                                               "size":  508905,
+                                               "sha256":  "68ec4cf72032018e53e0adb5c0c0d6aec2ff8e07e51ab1d8a8e1d606f9e3e60a"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "FlintTommyTwoGunGrey.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/FlintTommyTwoGunGrey.html",
+                                                   "size":  24601341,
+                                                   "sha256":  "0e0b0bbd07cb8295b67ae3f6df311e32e30fd2fde09c93f03debe404c89b9f0c"
+                                               }
+                               },
+                     "source_sha256":  "6185eddb15f689e7a9e2588f4d5b1a238fac6876de9a053e09082e775a734d30",
+                     "updated":  "2026-12-29"
                  },
                  {
                      "id":  "FlintWasteland",
@@ -4472,6 +4658,37 @@
                                },
                      "source_sha256":  "12d4d3c7c9c9d1009615df5890ab1171fedd9d20b6c2be1d7f86a2ece5934765",
                      "updated":  "2026-12-01"
+                 },
+                 {
+                     "id":  "GravekeeperBlingKeeper",
+                     "kind":  "heroes",
+                     "name":  "Gravekeeper - BlingKeeper",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "gravekeeper/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/GravekeeperBlingKeeper/GravekeeperBlingKeeper.psd1",
+                     "icon":  "mods/GravekeeperBlingKeeper/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "GravekeeperBlingKeeper.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/GravekeeperBlingKeeper.zip",
+                                               "size":  802832,
+                                               "sha256":  "3b7a952ed2e27c53c3d362b95cf32d8fe9e6f970efa24a2cc355a1242445b0a8"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "GravekeeperBlingKeeper.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/GravekeeperBlingKeeper.html",
+                                                   "size":  31250192,
+                                                   "sha256":  "a01827de9431a163458a00ac461c33c8de32d69caf6c803388efb02587b29f20"
+                                               }
+                               },
+                     "source_sha256":  "d967bdab63252f7b02f5ea45a5023c997a03c255a81ca0f82a871862faf03115",
+                     "updated":  "2026-12-29"
                  },
                  {
                      "id":  "GravekeeperPixelkeeper",
@@ -5309,6 +5526,37 @@
                                },
                      "source_sha256":  "0d8818f3ec001d6a0d20f58ccbf28f689cbfcbd5970ec607c9f9b2ba99ff85bb",
                      "updated":  "2026-11-27"
+                 },
+                 {
+                     "id":  "KlanxSafari",
+                     "kind":  "heroes",
+                     "name":  "Klanx - Safari",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "klanx/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/KlanxSafari/KlanxSafari.psd1",
+                     "icon":  "mods/KlanxSafari/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "KlanxSafari.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/KlanxSafari.zip",
+                                               "size":  878011,
+                                               "sha256":  "62007654770135bd634d859fba7a49d1f3a26bbf6b65328b8d22105aa5709ef6"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "KlanxSafari.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/KlanxSafari.html",
+                                                   "size":  18306158,
+                                                   "sha256":  "7ecb6e3fbc18134b9e467fc004f50e4602986b58f33b8da43a90910927484e20"
+                                               }
+                               },
+                     "source_sha256":  "2f8d8e78563659b4ea5656633ae0bf4d254b9a3ee3676893baf6643c8a81aa6f",
+                     "updated":  "2026-12-29"
                  },
                  {
                      "id":  "KlanxShamrockKlanx",
@@ -6551,6 +6799,37 @@
                      "updated":  "2026-11-23"
                  },
                  {
+                     "id":  "MasterOfArmsMasterOfBows",
+                     "kind":  "heroes",
+                     "name":  "Master Of Arms - Master of Bows",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "master_of_arms/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/MasterOfArmsMasterOfBows/MasterOfArmsMasterOfBows.psd1",
+                     "icon":  "mods/MasterOfArmsMasterOfBows/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "MasterOfArmsMasterOfBows.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/MasterOfArmsMasterOfBows.zip",
+                                               "size":  1069625,
+                                               "sha256":  "7e7ad6e6e6ac34445e6183cd4f15789402f15d1ae53158024f19a64a5ae40c95"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "MasterOfArmsMasterOfBows.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/MasterOfArmsMasterOfBows.html",
+                                                   "size":  37271802,
+                                                   "sha256":  "66d83e66bcb45a76ff7ba6ca355b8a75612f28209cda45c85bbfa23b838c5ea0"
+                                               }
+                               },
+                     "source_sha256":  "db84ef6e8a711b5bfbbfc96cdfdb5eb3800b5d915eaa3bab27d5d7a2c7d5c2c2",
+                     "updated":  "2026-12-29"
+                 },
+                 {
                      "id":  "MasterOfArmsMistressOfArms",
                      "kind":  "heroes",
                      "name":  "Master Of Arms - Mistress of Arms",
@@ -7543,6 +7822,37 @@
                      "updated":  "2026-11-23"
                  },
                  {
+                     "id":  "PearlPumpkinParty",
+                     "kind":  "heroes",
+                     "name":  "Pearl - Pumpkin Party",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "pearl/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/PearlPumpkinParty/PearlPumpkinParty.psd1",
+                     "icon":  "mods/PearlPumpkinParty/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "PearlPumpkinParty.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/PearlPumpkinParty.zip",
+                                               "size":  607244,
+                                               "sha256":  "c0b18f2730351e7f4177c7275995a38ab9ebb438988d7ad0b2030b3d5771a0b9"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "PearlPumpkinParty.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/PearlPumpkinParty.html",
+                                                   "size":  19507871,
+                                                   "sha256":  "bf1d7e54fd0a208352800136aaf4695c5d9b1b679f9b963f09e637807679bf99"
+                                               }
+                               },
+                     "source_sha256":  "cedaefdabfc0be815e55d8f2760534e6c0c765ccd61394c3dfd6971d6533ce7d",
+                     "updated":  "2026-12-29"
+                 },
+                 {
                      "id":  "PebblesBoulderdash",
                      "kind":  "heroes",
                      "name":  "Pebbles - Boulderdash",
@@ -8101,6 +8411,37 @@
                      "updated":  "2026-12-03"
                  },
                  {
+                     "id":  "PredatorBadBunny",
+                     "kind":  "heroes",
+                     "name":  "Predator - Bad Bunny",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "predator/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/PredatorBadBunny/PredatorBadBunny.psd1",
+                     "icon":  "mods/PredatorBadBunny/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "PredatorBadBunny.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/PredatorBadBunny.zip",
+                                               "size":  549655,
+                                               "sha256":  "3b139df6f4c29363afdbf33cbe18d2c93094ebf040f7ef1cd828e38fb5933e5f"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "PredatorBadBunny.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/PredatorBadBunny.html",
+                                                   "size":  27135112,
+                                                   "sha256":  "cafeff546099079cc7d6751f6907427d194c99ec289f4366fac669283d4ec22c"
+                                               }
+                               },
+                     "source_sha256":  "1f813df4843a3bca29708a39fa7f96a5f05d81a91d1cfc0cd35fee046c6ff8f3",
+                     "updated":  "2026-12-29"
+                 },
+                 {
                      "id":  "PredatorBeast",
                      "kind":  "heroes",
                      "name":  "Predator - Beast",
@@ -8192,6 +8533,37 @@
                                },
                      "source_sha256":  "8cd27fccd35840d57705fa8de06f901a0ba2965457f887894f05f9b770ca9f50",
                      "updated":  "2026-11-23"
+                 },
+                 {
+                     "id":  "PredatorBunnyNew",
+                     "kind":  "heroes",
+                     "name":  "Predator - Bunny (New)",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "predator/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/PredatorBunnyNew/PredatorBunnyNew.psd1",
+                     "icon":  "mods/PredatorBunnyNew/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "PredatorBunnyNew.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/PredatorBunnyNew.zip",
+                                               "size":  567452,
+                                               "sha256":  "bf56bc2b580cae45acc682e04f77a5da8812e472c692073c9bb4f376a33d2a77"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "PredatorBunnyNew.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/PredatorBunnyNew.html",
+                                                   "size":  28562160,
+                                                   "sha256":  "31777223f65d99c5f37402e1ec025d6b4b7279f48c12fa95306f3f6558d8eb5d"
+                                               }
+                               },
+                     "source_sha256":  "03e3ec73f7ffac09fef36d6d685f320e4e9398f6c6531164a1dd0099ea70b74e",
+                     "updated":  "2026-12-29"
                  },
                  {
                      "id":  "PredatorKhonKeanPredator",
@@ -11387,6 +11759,37 @@
                      "updated":  "2026-11-23"
                  },
                  {
+                     "id":  "VoodooJesterVoodooDoctorNew",
+                     "kind":  "heroes",
+                     "name":  "Voodoo Jester - Voodoo Doctor (New)",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "voodoo_jester/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/VoodooJesterVoodooDoctorNew/VoodooJesterVoodooDoctorNew.psd1",
+                     "icon":  "mods/VoodooJesterVoodooDoctorNew/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "VoodooJesterVoodooDoctorNew.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/VoodooJesterVoodooDoctorNew.zip",
+                                               "size":  685136,
+                                               "sha256":  "dcb06d7d881befbdc71028b8ccd03f36e63ee5fdb0a189ea8bb7848e37fa1639"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "VoodooJesterVoodooDoctorNew.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/VoodooJesterVoodooDoctorNew.html",
+                                                   "size":  18764842,
+                                                   "sha256":  "b7271c416122d5dd0e5113e13f614c57078f1cefa0c2653ea17c19d1c65a98e4"
+                                               }
+                               },
+                     "source_sha256":  "83502ab4e7ee83333a082688e3824ff184a478fddc852f19e01261dbc398ba5a",
+                     "updated":  "2026-12-29"
+                 },
+                 {
                      "id":  "WarBeastSkullcrusher",
                      "kind":  "heroes",
                      "name":  "War Beast - Skullcrusher",
@@ -11478,6 +11881,37 @@
                                },
                      "source_sha256":  "7eee8282c3350deeda22211aa3de0f40ce8ae59ef4a378a7ac9b1759ff23a5d9",
                      "updated":  "2026-11-25"
+                 },
+                 {
+                     "id":  "WitchSlayerSacrilege",
+                     "kind":  "heroes",
+                     "name":  "Witch Slayer - Sacrilege",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "witch_slayer/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/WitchSlayerSacrilege/WitchSlayerSacrilege.psd1",
+                     "icon":  "mods/WitchSlayerSacrilege/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "WitchSlayerSacrilege.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/WitchSlayerSacrilege.zip",
+                                               "size":  551804,
+                                               "sha256":  "106f4eb9484d496dfcef11ad5c476e1a0e242752f3f068945df9622a9eac3b84"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "WitchSlayerSacrilege.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/WitchSlayerSacrilege.html",
+                                                   "size":  40558501,
+                                                   "sha256":  "4b5f3441141cf27ecd11681eed692c56e25bb91db4a15d07f54ce3860e0e2dcc"
+                                               }
+                               },
+                     "source_sha256":  "d7a2799162cb2c87f5f2855133380d32adbc96b19bb62316b2d7d6399f08fb13",
+                     "updated":  "2026-12-29"
                  },
                  {
                      "id":  "WitchSlayerSinSlayer",
