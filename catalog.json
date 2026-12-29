@@ -1,12 +1,12 @@
 {
     "schema":  1,
-    "generated":  "2026-12-29T17:09:05+01:00",
+    "generated":  "2026-12-29T20:39:49+01:00",
     "repo":  "RebornModManager/heroes",
     "icons":  {
                   "asset":  "icons.zip",
                   "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/icons.zip",
-                  "size":  9782225,
-                  "sha256":  "4bad6cffd2a62c1786c02fa6e1da47cfbb71abdeab4d54a350c10ac9754e3053"
+                  "size":  10083013,
+                  "sha256":  "78da2e429eecc401c35cc22e047a9d6541db1c60f67232941abdd3484ea14a94"
               },
     "mods":  [
                  {
@@ -41,6 +41,99 @@
                      "updated":  "2026-12-29"
                  },
                  {
+                     "id":  "AccursedDiseasedAccursed",
+                     "kind":  "heroes",
+                     "name":  "Accursed - Diseased Accursed",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "accursed/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/AccursedDiseasedAccursed/AccursedDiseasedAccursed.psd1",
+                     "icon":  "mods/AccursedDiseasedAccursed/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "AccursedDiseasedAccursed.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/AccursedDiseasedAccursed.zip",
+                                               "size":  10551856,
+                                               "sha256":  "41e1c44dd06656b5950aa87a626b12678e74e44a06898b2f5d682a28599591a4"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "AccursedDiseasedAccursed.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/AccursedDiseasedAccursed.html",
+                                                   "size":  18724655,
+                                                   "sha256":  "94edb29985f1526ed1b367c2fe1be14bf192fe4da7587c80c796e31e28904419"
+                                               }
+                               },
+                     "source_sha256":  "d45ad910d8330d37b0f3d822966fae26954232d3f8372d835ce86a3ba3d2cdec",
+                     "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "AccursedGeneralNoroi",
+                     "kind":  "heroes",
+                     "name":  "Accursed - General Noroi",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "accursed/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/AccursedGeneralNoroi/AccursedGeneralNoroi.psd1",
+                     "icon":  "mods/AccursedGeneralNoroi/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "AccursedGeneralNoroi.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/AccursedGeneralNoroi.zip",
+                                               "size":  15855378,
+                                               "sha256":  "2c6eb356e77d5f8546a0d0b1b24505fde6b23d030fdf3319f29b9b850b9d4336"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "AccursedGeneralNoroi.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/AccursedGeneralNoroi.html",
+                                                   "size":  26064626,
+                                                   "sha256":  "2782c0d9f0a61531bc2566a51cc3f5df21bcbbda03495aec12b2f79334da3f1f"
+                                               }
+                               },
+                     "source_sha256":  "f39a38437715ffe95a012155959dfadbe0d0e8fd443b716db343500a9391d1a4",
+                     "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "AccursedGreenKnight",
+                     "kind":  "heroes",
+                     "name":  "Accursed - Green Knight",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "accursed/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/AccursedGreenKnight/AccursedGreenKnight.psd1",
+                     "icon":  "mods/AccursedGreenKnight/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "AccursedGreenKnight.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/AccursedGreenKnight.zip",
+                                               "size":  10439316,
+                                               "sha256":  "6bed535345f1eefb455732a3cf1bb39b0e449c848cb93192f2980b238a8df976"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "AccursedGreenKnight.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/AccursedGreenKnight.html",
+                                                   "size":  24556752,
+                                                   "sha256":  "70c464e08fb9cb33defa9fe2158573f0d0a1ebf2cb625b22549fbedd19993b90"
+                                               }
+                               },
+                     "source_sha256":  "43cf768db124d1bbb971ed0bb9dc6746c7796e1d29eb9ec24239102efe0a6e33",
+                     "updated":  "2026-12-29"
+                 },
+                 {
                      "id":  "AccursedLordOfLocusts",
                      "kind":  "heroes",
                      "name":  "Accursed - Lord of Locusts",
@@ -69,6 +162,37 @@
                                                }
                                },
                      "source_sha256":  "87764d9c43dd3a69c99037fdb526f9147daec422508b4a0b1ac57518591d2152",
+                     "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "AccursedRahwana",
+                     "kind":  "heroes",
+                     "name":  "Accursed - Rahwana",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "accursed/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/AccursedRahwana/AccursedRahwana.psd1",
+                     "icon":  "mods/AccursedRahwana/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "AccursedRahwana.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/AccursedRahwana.zip",
+                                               "size":  17082529,
+                                               "sha256":  "92dc58c9ad0f9907edf507f6336a6c399f326d4daa1359e98f63e7cf6e55813c"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "AccursedRahwana.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/AccursedRahwana.html",
+                                                   "size":  20884700,
+                                                   "sha256":  "3b63dd7c3dc812ab78b1888954f29a9bef919a700f97d9d2de03f54cf0085b8c"
+                                               }
+                               },
+                     "source_sha256":  "0c30098989a485ba276bf49baf728370a17cea587bc784a5dc2ab44772366251",
                      "updated":  "2026-12-29"
                  },
                  {
@@ -4660,6 +4784,37 @@
                      "updated":  "2026-12-29"
                  },
                  {
+                     "id":  "GravekeeperArchlich",
+                     "kind":  "heroes",
+                     "name":  "Gravekeeper - Archlich",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "gravekeeper/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/GravekeeperArchlich/GravekeeperArchlich.psd1",
+                     "icon":  "mods/GravekeeperArchlich/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "GravekeeperArchlich.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/GravekeeperArchlich.zip",
+                                               "size":  22538746,
+                                               "sha256":  "67ffc51702a4c5bd653f422ff9f666311a200eba08363778b0d80461998581cd"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "GravekeeperArchlich.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/GravekeeperArchlich.html",
+                                                   "size":  16261890,
+                                                   "sha256":  "ede55e9b0c62aa01567a346765283de0b3230f42075ffe1755f7b7f33a496b57"
+                                               }
+                               },
+                     "source_sha256":  "0ed64394871f389c9e39665601c08817eb702aa513a650371ec99da5bd928946",
+                     "updated":  "2026-12-29"
+                 },
+                 {
                      "id":  "GravekeeperBlingKeeper",
                      "kind":  "heroes",
                      "name":  "Gravekeeper - BlingKeeper",
@@ -4750,6 +4905,37 @@
                                                }
                                },
                      "source_sha256":  "be4eb88f118d6a3038262dca97abb032be25e5a511ec232d81b92f468cff45e5",
+                     "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "GravekeeperSnotKeeper",
+                     "kind":  "heroes",
+                     "name":  "Gravekeeper - Snot Keeper",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "gravekeeper/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/GravekeeperSnotKeeper/GravekeeperSnotKeeper.psd1",
+                     "icon":  "mods/GravekeeperSnotKeeper/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "GravekeeperSnotKeeper.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/GravekeeperSnotKeeper.zip",
+                                               "size":  21200772,
+                                               "sha256":  "29671ccf9d44a4c9fd7e68e3fe77a44dc6c387640711ac60a420149f086ea0d6"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "GravekeeperSnotKeeper.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/GravekeeperSnotKeeper.html",
+                                                   "size":  18969437,
+                                                   "sha256":  "5337fe61b80acb87e916d46d591b0e3b21852ff8b529cc7a1b5ac01423a37476"
+                                               }
+                               },
+                     "source_sha256":  "230a562ffb838908226bc941ca4c2a03f402071c5a1b5390d0518dd17e4b1a05",
                      "updated":  "2026-12-29"
                  },
                  {
@@ -7636,6 +7822,130 @@
                      "updated":  "2026-12-29"
                  },
                  {
+                     "id":  "NymphoraBeelzebub",
+                     "kind":  "heroes",
+                     "name":  "Nymphora - Beelzebub",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "nymphora/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/NymphoraBeelzebub/NymphoraBeelzebub.psd1",
+                     "icon":  "mods/NymphoraBeelzebub/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "NymphoraBeelzebub.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/NymphoraBeelzebub.zip",
+                                               "size":  8174380,
+                                               "sha256":  "9cb369878989385e379b7bd2bf20c8cc43805ed47124529bbc77ca527511844e"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "NymphoraBeelzebub.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/NymphoraBeelzebub.html",
+                                                   "size":  21933815,
+                                                   "sha256":  "142fd4351d3815306e6dd9abe2c0fd21f13b155d6b57ab9276ff9f95468d9cfd"
+                                               }
+                               },
+                     "source_sha256":  "121d3b7e82ce7b93f9921446bb5fdf743771fbbe716118af1da31c37393d0cec",
+                     "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "NymphoraFatNymphora",
+                     "kind":  "heroes",
+                     "name":  "Nymphora - Fat Nymphora",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "nymphora/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/NymphoraFatNymphora/NymphoraFatNymphora.psd1",
+                     "icon":  "mods/NymphoraFatNymphora/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "NymphoraFatNymphora.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/NymphoraFatNymphora.zip",
+                                               "size":  8522714,
+                                               "sha256":  "3f41e0b7e62cd67b67995f783c2886cb58d1d3aae165b7e2686ab26bf8b5d020"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "NymphoraFatNymphora.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/NymphoraFatNymphora.html",
+                                                   "size":  25913115,
+                                                   "sha256":  "0c7e7f0d14be38eb9d07e08de818f345a77f00e26ded682ddc95442d5befdd07"
+                                               }
+                               },
+                     "source_sha256":  "714d83c5bd8a90340420ed91e82d1608a23eff85cbe880b09069dc160d27aae8",
+                     "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "NymphoraHummingbird",
+                     "kind":  "heroes",
+                     "name":  "Nymphora - Hummingbird",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "nymphora/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/NymphoraHummingbird/NymphoraHummingbird.psd1",
+                     "icon":  "mods/NymphoraHummingbird/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "NymphoraHummingbird.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/NymphoraHummingbird.zip",
+                                               "size":  9838785,
+                                               "sha256":  "dd7cff6abccc86cedc2f3f30d2d01be0320a83d400054fb790af47d0a48d2338"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "NymphoraHummingbird.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/NymphoraHummingbird.html",
+                                                   "size":  18868042,
+                                                   "sha256":  "2c551db3ddd453daf70d687407b8a419f16255ab2b853d2d65f51a97213bd84c"
+                                               }
+                               },
+                     "source_sha256":  "e971ecc35146496c307910ada6df4ba0dd5aabf9c244c4b0dc6fbf167e6062e4",
+                     "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "NymphoraUnseelie",
+                     "kind":  "heroes",
+                     "name":  "Nymphora - Unseelie Nymphora",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "nymphora/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/NymphoraUnseelie/NymphoraUnseelie.psd1",
+                     "icon":  "mods/NymphoraUnseelie/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "NymphoraUnseelie.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/NymphoraUnseelie.zip",
+                                               "size":  9300153,
+                                               "sha256":  "abe8433b956d1f3919a4fb02f1638cd0cd2b92a82d3bfc644f4dc3502377e6f7"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "NymphoraUnseelie.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/NymphoraUnseelie.html",
+                                                   "size":  21057216,
+                                                   "sha256":  "373837abe3671e472551f265f48c80cdedb16cb468b0048fcc8a2e1702310543"
+                                               }
+                               },
+                     "source_sha256":  "10697f0562365b2d69d7932efbeff1f3a5a4b4f7696a19d48892051adedc5cb9",
+                     "updated":  "2026-12-29"
+                 },
+                 {
                      "id":  "PandamoniumAmandaPanda",
                      "kind":  "heroes",
                      "name":  "Pandamonium - Amanda Panda",
@@ -7822,6 +8132,99 @@
                      "updated":  "2026-12-29"
                  },
                  {
+                     "id":  "PearlBrann",
+                     "kind":  "heroes",
+                     "name":  "Pearl - Brann",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "pearl/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/PearlBrann/PearlBrann.psd1",
+                     "icon":  "mods/PearlBrann/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "PearlBrann.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/PearlBrann.zip",
+                                               "size":  8982998,
+                                               "sha256":  "5269573d84b698df79551702ca21e945eae4a09a316dfaf71cea3e9604307b6d"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "PearlBrann.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/PearlBrann.html",
+                                                   "size":  17806829,
+                                                   "sha256":  "0df0db84374e7ca46542027061b2e53d5106ceb102ebb4f5da4a2747f75ace4b"
+                                               }
+                               },
+                     "source_sha256":  "8f2563ed789404ad61c532159ddc6024d0c64d3ec58065a72c0cd80c17b16a56",
+                     "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "PearlMalice",
+                     "kind":  "heroes",
+                     "name":  "Pearl - Malice",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "pearl/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/PearlMalice/PearlMalice.psd1",
+                     "icon":  "mods/PearlMalice/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "PearlMalice.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/PearlMalice.zip",
+                                               "size":  8996507,
+                                               "sha256":  "b41296ed88fba51f0e1817bd81584f7dcd92ca188c5dd224a61f761c9aef791f"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "PearlMalice.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/PearlMalice.html",
+                                                   "size":  16605531,
+                                                   "sha256":  "0725cef2bcaa4b57b25639ea9062049b610a4ac542643597f4ea9a9650578b72"
+                                               }
+                               },
+                     "source_sha256":  "c1ab9cc5a731522843f972b10caab19953be0c446ee00e23e06fad9b1410c346",
+                     "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "PearlPopcorn",
+                     "kind":  "heroes",
+                     "name":  "Pearl - Popcorn",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "pearl/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/PearlPopcorn/PearlPopcorn.psd1",
+                     "icon":  "mods/PearlPopcorn/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "PearlPopcorn.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/PearlPopcorn.zip",
+                                               "size":  9256936,
+                                               "sha256":  "eb0e79eac761acaa03ef28eef850d80b97d7912b81a2de2213b0a180137f2fa3"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "PearlPopcorn.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/PearlPopcorn.html",
+                                                   "size":  18281809,
+                                                   "sha256":  "6e7d07a79f9b73b25c9ada17e3f86ada4286761bae1f3538dc7b318c12fb2d23"
+                                               }
+                               },
+                     "source_sha256":  "f52c8379d87cfb168264944b21021854b8874a6773319da7e311644b86d9dd5a",
+                     "updated":  "2026-12-29"
+                 },
+                 {
                      "id":  "PearlPumpkinParty",
                      "kind":  "heroes",
                      "name":  "Pearl - Pumpkin Party",
@@ -7850,6 +8253,68 @@
                                                }
                                },
                      "source_sha256":  "a7b8197045e76a274f0c42888ce57eb18f45445185da6c72dc12a5c1f773797a",
+                     "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "PearlShadian",
+                     "kind":  "heroes",
+                     "name":  "Pearl - Shadian",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "pearl/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/PearlShadian/PearlShadian.psd1",
+                     "icon":  "mods/PearlShadian/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "PearlShadian.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/PearlShadian.zip",
+                                               "size":  8975265,
+                                               "sha256":  "3d851a5cdbc9f1eba1087d120d0eb84c096a8ae671e6353f26d787e53a907de4"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "PearlShadian.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/PearlShadian.html",
+                                                   "size":  14125629,
+                                                   "sha256":  "6f77a490dfe01a582918d6feea3681320831e01867d94a8d58d8b5e86219e321"
+                                               }
+                               },
+                     "source_sha256":  "bc5e5bb1e704aea7da99dd1ab51b1e2ac35dc89313b945050b847272ba4b5923",
+                     "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "PearlSnowglobe",
+                     "kind":  "heroes",
+                     "name":  "Pearl - Snowglobe",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "pearl/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/PearlSnowglobe/PearlSnowglobe.psd1",
+                     "icon":  "mods/PearlSnowglobe/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "PearlSnowglobe.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/PearlSnowglobe.zip",
+                                               "size":  14518849,
+                                               "sha256":  "9a9c40aff532dac77b19e96037a9e8c5e842349c93ad9e27b137350f49c1b1a0"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "PearlSnowglobe.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/PearlSnowglobe.html",
+                                                   "size":  22488372,
+                                                   "sha256":  "c6e6c33983544bccbc39ab3885bf2c584acfde5cac5836dbaf9640ce6cc3befe"
+                                               }
+                               },
+                     "source_sha256":  "e39639dc8ff1f15e6b465e0190d4ba4bf8a34e59ed692b772d7503da0756211b",
                      "updated":  "2026-12-29"
                  },
                  {
@@ -9775,6 +10240,68 @@
                      "updated":  "2026-12-29"
                  },
                  {
+                     "id":  "RhapsodyDeathMetal",
+                     "kind":  "heroes",
+                     "name":  "Rhapsody - Death Metal",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "rhapsody/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/RhapsodyDeathMetal/RhapsodyDeathMetal.psd1",
+                     "icon":  "mods/RhapsodyDeathMetal/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "RhapsodyDeathMetal.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/RhapsodyDeathMetal.zip",
+                                               "size":  9392740,
+                                               "sha256":  "beecf673cdf57122e825efcfeb11c1e753db6bbd2510ddd42f83d885138daf63"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "RhapsodyDeathMetal.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/RhapsodyDeathMetal.html",
+                                                   "size":  14065598,
+                                                   "sha256":  "f2407ddb6c50b6527f85e80b6af289197dae4f3ff9956a7c0a8f018c66b881b1"
+                                               }
+                               },
+                     "source_sha256":  "3562548e23d588cc99627be853cef585dd9648c14c4396b145223ac34720f17b",
+                     "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "RhapsodyHatsuneMiku",
+                     "kind":  "heroes",
+                     "name":  "Rhapsody - Hatsune Miku",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "rhapsody/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/RhapsodyHatsuneMiku/RhapsodyHatsuneMiku.psd1",
+                     "icon":  "mods/RhapsodyHatsuneMiku/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "RhapsodyHatsuneMiku.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/RhapsodyHatsuneMiku.zip",
+                                               "size":  22693136,
+                                               "sha256":  "061e5125eda39b471c8ac1b95a36ff18e7a409eb7ff493411a19744f98b3186c"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "RhapsodyHatsuneMiku.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/RhapsodyHatsuneMiku.html",
+                                                   "size":  34528878,
+                                                   "sha256":  "e444f1ed66b03ac776215c7b75505673689900be16a165532802a1fe4f1a45d5"
+                                               }
+                               },
+                     "source_sha256":  "cdaa93a78341f4c59975e6960d0117958882ad903303ff7f665c6a91af2fd486",
+                     "updated":  "2026-12-29"
+                 },
+                 {
                      "id":  "RhapsodyThrillerRhapsody",
                      "kind":  "heroes",
                      "name":  "Rhapsody - Thriller Rhapsody",
@@ -9803,6 +10330,37 @@
                                                }
                                },
                      "source_sha256":  "cbaa34c70522dc33b98cd1020ff68b781ad585f3ac6b3f512920e32acc6113ed",
+                     "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "RhapsodyTourmaline",
+                     "kind":  "heroes",
+                     "name":  "Rhapsody - Tourmaline Paragon",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "rhapsody/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/RhapsodyTourmaline/RhapsodyTourmaline.psd1",
+                     "icon":  "mods/RhapsodyTourmaline/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "RhapsodyTourmaline.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/RhapsodyTourmaline.zip",
+                                               "size":  10763190,
+                                               "sha256":  "bc49c940f8ea41d97ff5c8daecf8e0b7500f41470ace843d37a8cbb4d8f86d34"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "RhapsodyTourmaline.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/RhapsodyTourmaline.html",
+                                                   "size":  22801656,
+                                                   "sha256":  "66305019b13515d50b4fcb3929926e7c0f4102efbd9b4ed6f85548e7a077644c"
+                                               }
+                               },
+                     "source_sha256":  "361a53891e06fc4c5c08297637e7e0db2798f9fc61d645548692610dd563d8b7",
                      "updated":  "2026-12-29"
                  },
                  {
@@ -10581,6 +11139,192 @@
                      "updated":  "2026-12-29"
                  },
                  {
+                     "id":  "SirBenzingtonBajutsuBenzi",
+                     "kind":  "heroes",
+                     "name":  "Sir Benzington - Bajutsu Benzi",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "sir_benzington/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/SirBenzingtonBajutsuBenzi/SirBenzingtonBajutsuBenzi.psd1",
+                     "icon":  "mods/SirBenzingtonBajutsuBenzi/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "SirBenzingtonBajutsuBenzi.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/SirBenzingtonBajutsuBenzi.zip",
+                                               "size":  16970863,
+                                               "sha256":  "ca3cf2dae0f6fd5163b1326248f6d9db65713cd6a236e63fc54a6da2fb4e43d8"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "SirBenzingtonBajutsuBenzi.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/SirBenzingtonBajutsuBenzi.html",
+                                                   "size":  28288151,
+                                                   "sha256":  "b42a5398673594428e9168191304ad4cc0437606c950f70dfb08d69987015791"
+                                               }
+                               },
+                     "source_sha256":  "dda4793d3aab813339f348c00704d5892e433b26eb8549d989fe4bbae0b816d4",
+                     "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "SirBenzingtonDropBearzington",
+                     "kind":  "heroes",
+                     "name":  "Sir Benzington - Drop Bearzington",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "sir_benzington/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/SirBenzingtonDropBearzington/SirBenzingtonDropBearzington.psd1",
+                     "icon":  "mods/SirBenzingtonDropBearzington/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "SirBenzingtonDropBearzington.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/SirBenzingtonDropBearzington.zip",
+                                               "size":  9278297,
+                                               "sha256":  "05cb05f9bb186970a652bda489e0d9367b5f5510a4c3691492c4be97a13455f9"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "SirBenzingtonDropBearzington.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/SirBenzingtonDropBearzington.html",
+                                                   "size":  18782694,
+                                                   "sha256":  "34a0e4c16baf5572159f9098d9f9de5f0d426cae8bddaafe59146d2661da0665"
+                                               }
+                               },
+                     "source_sha256":  "506690365d16d43317a06778dfc011e53d02bd2851f8fd4043e1dd21b0db8b33",
+                     "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "SirBenzingtonEndBringerLancelot",
+                     "kind":  "heroes",
+                     "name":  "Sir Benzington - End Bringer Lancelot",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "sir_benzington/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/SirBenzingtonEndBringerLancelot/SirBenzingtonEndBringerLancelot.psd1",
+                     "icon":  "mods/SirBenzingtonEndBringerLancelot/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "SirBenzingtonEndBringerLancelot.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/SirBenzingtonEndBringerLancelot.zip",
+                                               "size":  24390354,
+                                               "sha256":  "0f9cfb9c8e2744e5ec66824c835301084af7e72c270ecfb6f74eb975e00642cf"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "SirBenzingtonEndBringerLancelot.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/SirBenzingtonEndBringerLancelot.html",
+                                                   "size":  31109712,
+                                                   "sha256":  "0807b38ed564bdd83d7c6c4eda78b7936b5284634524477cf4c85e7f7c2cc934"
+                                               }
+                               },
+                     "source_sha256":  "c7ade21540f2fb5092a6450d487fb580fd3dcdfb2ac6c5f5956435eebe635b15",
+                     "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "SirBenzingtonGrizzington",
+                     "kind":  "heroes",
+                     "name":  "Sir Benzington - Grizzington",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "sir_benzington/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/SirBenzingtonGrizzington/SirBenzingtonGrizzington.psd1",
+                     "icon":  "mods/SirBenzingtonGrizzington/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "SirBenzingtonGrizzington.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/SirBenzingtonGrizzington.zip",
+                                               "size":  38226398,
+                                               "sha256":  "0e0e158c0519182125e8bc267fa70c8bbeb6f93e875df0f5f354082083710485"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "SirBenzingtonGrizzington.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/SirBenzingtonGrizzington.html",
+                                                   "size":  28402921,
+                                                   "sha256":  "dda1c639be1a7d446a0ef498aae5f45189a905c98814a7c4b642e699c513218c"
+                                               }
+                               },
+                     "source_sha256":  "447cb544b05feebf6149bb293a94105b0205ccd746c69e3d9e9e082d9612ebb8",
+                     "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "SirBenzingtonSirTerrowin",
+                     "kind":  "heroes",
+                     "name":  "Sir Benzington - Sir Terrowin",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "sir_benzington/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/SirBenzingtonSirTerrowin/SirBenzingtonSirTerrowin.psd1",
+                     "icon":  "mods/SirBenzingtonSirTerrowin/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "SirBenzingtonSirTerrowin.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/SirBenzingtonSirTerrowin.zip",
+                                               "size":  9499577,
+                                               "sha256":  "0d07806d8cefdd2217eac43060d43a8a48ef506e3e31b8032c1fb826cb356be5"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "SirBenzingtonSirTerrowin.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/SirBenzingtonSirTerrowin.html",
+                                                   "size":  21743410,
+                                                   "sha256":  "b81125243c04f38b58f39020ff14e5edca343ac425cc062e30539219ef1c1737"
+                                               }
+                               },
+                     "source_sha256":  "c6ec028fac8d6764f7bfa47c91177ce31034724998924ae8d659e38bf4ee8f14",
+                     "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "SirBenzingtonZhaoYun",
+                     "kind":  "heroes",
+                     "name":  "Sir Benzington - Zhao Yun",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "sir_benzington/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/SirBenzingtonZhaoYun/SirBenzingtonZhaoYun.psd1",
+                     "icon":  "mods/SirBenzingtonZhaoYun/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "SirBenzingtonZhaoYun.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/SirBenzingtonZhaoYun.zip",
+                                               "size":  24109544,
+                                               "sha256":  "d53a2fa542ce8f4303fd15cfed1a59ed7f1cd450dab45eba3b52f54f07ea035d"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "SirBenzingtonZhaoYun.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/SirBenzingtonZhaoYun.html",
+                                                   "size":  32932571,
+                                                   "sha256":  "22fcf01f2bcc48ba0e1450a8b83f756a398e308188df9d472fce353d02eda514"
+                                               }
+                               },
+                     "source_sha256":  "bc77690562ec5eb973d983424b22cef899b148bf93fc8a005810378028160a7d",
+                     "updated":  "2026-12-29"
+                 },
+                 {
                      "id":  "SlitherDeep",
                      "kind":  "heroes",
                      "name":  "Slither - Deep",
@@ -10736,6 +11480,99 @@
                      "updated":  "2026-12-29"
                  },
                  {
+                     "id":  "SoulReaperCharon",
+                     "kind":  "heroes",
+                     "name":  "Soul Reaper - Charon",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "soul_reaper/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/SoulReaperCharon/SoulReaperCharon.psd1",
+                     "icon":  "mods/SoulReaperCharon/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "SoulReaperCharon.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/SoulReaperCharon.zip",
+                                               "size":  10665277,
+                                               "sha256":  "e9268611878a0971d39420dd64ac7d13176f824395fafd70b273ccae1a0b217b"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "SoulReaperCharon.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/SoulReaperCharon.html",
+                                                   "size":  14405058,
+                                                   "sha256":  "62d2eb91d67f901842cf027cecc88645dea78344223e8593c7eac9728fc019c2"
+                                               }
+                               },
+                     "source_sha256":  "9e02ad223376f1ca7941b559a5e2bc6046df6231d475601acc5a42cc9fea2215",
+                     "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "SoulReaperGrimReaper",
+                     "kind":  "heroes",
+                     "name":  "Soul Reaper - Grim Reaper",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "soul_reaper/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/SoulReaperGrimReaper/SoulReaperGrimReaper.psd1",
+                     "icon":  "mods/SoulReaperGrimReaper/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "SoulReaperGrimReaper.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/SoulReaperGrimReaper.zip",
+                                               "size":  7070594,
+                                               "sha256":  "039f2cc301efd74fe286b54dcba86780e9d4fa43e75717840b1521689f469f5f"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "SoulReaperGrimReaper.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/SoulReaperGrimReaper.html",
+                                                   "size":  14280896,
+                                                   "sha256":  "c9569ffa4cd57bad2638c30351ee0f73cb9e3d2aac6d0f9342471a2b3114e2f0"
+                                               }
+                               },
+                     "source_sha256":  "45ddc5dbfc3c029bcdb833fbe886b12c24d905b9aadf9c5acf0820aaed710472",
+                     "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "SoulReaperRoboReaper",
+                     "kind":  "heroes",
+                     "name":  "Soul Reaper - RoboReaper",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "soul_reaper/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/SoulReaperRoboReaper/SoulReaperRoboReaper.psd1",
+                     "icon":  "mods/SoulReaperRoboReaper/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "SoulReaperRoboReaper.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/SoulReaperRoboReaper.zip",
+                                               "size":  9913620,
+                                               "sha256":  "f4b40c645ed5914d545cd74fcb7650e62965bab0bf371797ef30cc4150e6c6d0"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "SoulReaperRoboReaper.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/SoulReaperRoboReaper.html",
+                                                   "size":  17104285,
+                                                   "sha256":  "1f97259367bef4608c97565f4441bf9f0f6105b727705e6414f62878648c3ecf"
+                                               }
+                               },
+                     "source_sha256":  "af02d64a0ef77cd871f915875391396c0fe9e84d3c8fdf8d2fba0e117ce35206",
+                     "updated":  "2026-12-29"
+                 },
+                 {
                      "id":  "SoulReaperShadowReaper",
                      "kind":  "heroes",
                      "name":  "Soul Reaper - Shadow Reaper",
@@ -10764,6 +11601,37 @@
                                                }
                                },
                      "source_sha256":  "0ed95163e15e7c206c3661074002c6816eb4d4c6a302925cb2c1b732919e53dd",
+                     "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "SoulReaperYanluoWang",
+                     "kind":  "heroes",
+                     "name":  "Soul Reaper - Yanluo Wang",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "soul_reaper/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/SoulReaperYanluoWang/SoulReaperYanluoWang.psd1",
+                     "icon":  "mods/SoulReaperYanluoWang/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "SoulReaperYanluoWang.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/SoulReaperYanluoWang.zip",
+                                               "size":  21596784,
+                                               "sha256":  "c1626c25212a01792aa2b43ac75c87d50571a8bd9400db904e117fdc5e7afebc"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "SoulReaperYanluoWang.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/SoulReaperYanluoWang.html",
+                                                   "size":  43342733,
+                                                   "sha256":  "42a7803dfc74527fac5e2d64b821661cb005503b17c8c872b3e793c213a82e38"
+                                               }
+                               },
+                     "source_sha256":  "31d8817d1c73160ed05217393b664742877336fff5b2ce1957f73c9c3bcb021f",
                      "updated":  "2026-12-29"
                  },
                  {
@@ -11446,6 +12314,130 @@
                                                }
                                },
                      "source_sha256":  "80ae379ff05bbfd19ef4bc03e876f8958a1b50a17c25350217387f52c18f929b",
+                     "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "TundraAllfatherOdin",
+                     "kind":  "heroes",
+                     "name":  "Tundra - Allfather Odin",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "tundra/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/TundraAllfatherOdin/TundraAllfatherOdin.psd1",
+                     "icon":  "mods/TundraAllfatherOdin/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "TundraAllfatherOdin.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/TundraAllfatherOdin.zip",
+                                               "size":  17061250,
+                                               "sha256":  "58abb5b09dd15f374a6c7fdb9da5747d04ef96984c3ab3f36f9dbac87d4a2685"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "TundraAllfatherOdin.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/TundraAllfatherOdin.html",
+                                                   "size":  18555137,
+                                                   "sha256":  "7c2efebc3c9df4c3afff40f975aa0f9dd555aac4c9d51c3ead6419b44de6a197"
+                                               }
+                               },
+                     "source_sha256":  "a819eeed8106a3df21720dec7de865413f11e43e669cb0f5437d846b8e5ce4a9",
+                     "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "TundraALPHATundra",
+                     "kind":  "heroes",
+                     "name":  "Tundra - ALPHA Tundra",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "tundra/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/TundraALPHATundra/TundraALPHATundra.psd1",
+                     "icon":  "mods/TundraALPHATundra/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "TundraALPHATundra.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/TundraALPHATundra.zip",
+                                               "size":  17072972,
+                                               "sha256":  "9cb9d50136ceb302c0a87cf1664b24213ba60ae12b8322cc26c6dc0cc8d8d4e8"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "TundraALPHATundra.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/TundraALPHATundra.html",
+                                                   "size":  19177534,
+                                                   "sha256":  "e6a666022f1ba651474abc3f266988cec184a9956a986623836edc2f3ae3e400"
+                                               }
+                               },
+                     "source_sha256":  "27ad54dc99f9d01850cba2e9d5ca516fa48a6e94dc3028e057f18d579487e790",
+                     "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "TundraMountainTundra",
+                     "kind":  "heroes",
+                     "name":  "Tundra - Mountain Tundra",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "tundra/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/TundraMountainTundra/TundraMountainTundra.psd1",
+                     "icon":  "mods/TundraMountainTundra/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "TundraMountainTundra.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/TundraMountainTundra.zip",
+                                               "size":  7899305,
+                                               "sha256":  "94a0f4d18caf4dc63a05d7b787dda7b798b8c01a30182c2484f18600720198fe"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "TundraMountainTundra.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/TundraMountainTundra.html",
+                                                   "size":  15384002,
+                                                   "sha256":  "828fc009e0480d756943f12acbcfac63134bfd704c59adabfce2036dd3f140c1"
+                                               }
+                               },
+                     "source_sha256":  "4bbb2698f999faaef44a2180e4d9ff899722a28ee619e8e4e7677c53dff0fc54",
+                     "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "TundraOdin",
+                     "kind":  "heroes",
+                     "name":  "Tundra - Odin",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "tundra/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-29",
+                     "patch":  false,
+                     "psd1":  "mods/TundraOdin/TundraOdin.psd1",
+                     "icon":  "mods/TundraOdin/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "TundraOdin.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/TundraOdin.zip",
+                                               "size":  19038713,
+                                               "sha256":  "064d61b6bb19458d1fff560177702c387e3c95cb06062aff431f900104f09dc0"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "TundraOdin.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/TundraOdin.html",
+                                                   "size":  21500850,
+                                                   "sha256":  "7cc838a124a22165a7e93097299425be3e42096f97a19631428f77efadd4360d"
+                                               }
+                               },
+                     "source_sha256":  "1f56bb8e546ec2a2b07f752d60bc96d1be2943326cabca7f2c3b190090e36361",
                      "updated":  "2026-12-29"
                  },
                  {
