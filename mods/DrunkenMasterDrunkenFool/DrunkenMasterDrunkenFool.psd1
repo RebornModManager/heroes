@@ -4,5 +4,4 @@
     Category    = 'Hero'
     Group       = 'drunken_master/base'
     Added       = '2026-11-02'
-    Badge       = 'test'
 }
