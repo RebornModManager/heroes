@@ -1,12 +1,12 @@
 {
     "schema":  1,
-    "generated":  "2026-12-30T16:18:18+01:00",
+    "generated":  "2026-12-30T22:46:48+01:00",
     "repo":  "RebornModManager/heroes",
     "icons":  {
                   "asset":  "icons.zip",
                   "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/icons.zip",
-                  "size":  10376366,
-                  "sha256":  "73862d26600097e89d9bba27a6558159531e3be99e96aca7d3f15a7bd59d6781"
+                  "size":  10454163,
+                  "sha256":  "cab9868f21dc2cc156954aff392a573783d3792e833315504e3b67ede5706723"
               },
     "mods":  [
                  {
@@ -8070,6 +8070,130 @@
                      "updated":  "2026-12-30"
                  },
                  {
+                     "id":  "MyrmidonMermaidon",
+                     "kind":  "heroes",
+                     "name":  "Myrmidon - Mermaidon",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "myrmidon/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-30",
+                     "patch":  false,
+                     "psd1":  "mods/MyrmidonMermaidon/MyrmidonMermaidon.psd1",
+                     "icon":  "mods/MyrmidonMermaidon/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "MyrmidonMermaidon.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/MyrmidonMermaidon.zip",
+                                               "size":  16946078,
+                                               "sha256":  "8b3bbff76fd86f285046564d8f9ad44c48b13a3667bd2cc12186d5cd0d5e7bd0"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "MyrmidonMermaidon.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/MyrmidonMermaidon.html",
+                                                   "size":  14236959,
+                                                   "sha256":  "b210eea118b28784d17c18d2f07e27dd5d5d3f910492e26ec621e09decac389b"
+                                               }
+                               },
+                     "source_sha256":  "d0d9e5d2dfcc376ace8671ead54346c7a4ae525f81fdb88ebf5788bdcbc9fb8e",
+                     "updated":  "2026-12-30"
+                 },
+                 {
+                     "id":  "MyrmidonMisfitMyrmidon",
+                     "kind":  "heroes",
+                     "name":  "Myrmidon - Misfit Myrmidon",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "myrmidon/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-30",
+                     "patch":  false,
+                     "psd1":  "mods/MyrmidonMisfitMyrmidon/MyrmidonMisfitMyrmidon.psd1",
+                     "icon":  "mods/MyrmidonMisfitMyrmidon/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "MyrmidonMisfitMyrmidon.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/MyrmidonMisfitMyrmidon.zip",
+                                               "size":  25956473,
+                                               "sha256":  "3d0da85fce56fb6ec2b3fee0eda14becb94f366c493cd8b21d0c7612bdc6d374"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "MyrmidonMisfitMyrmidon.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/MyrmidonMisfitMyrmidon.html",
+                                                   "size":  15817977,
+                                                   "sha256":  "989bf27b312cabe3ce6543022e1e5b9050b6ea9b1dc79ec22101acf8a5cf9159"
+                                               }
+                               },
+                     "source_sha256":  "19fc5623ef7b9eaf3f1e84e5cbe764e74d01cff55e1d2c19d2e65c26009f0939",
+                     "updated":  "2026-12-30"
+                 },
+                 {
+                     "id":  "MyrmidonScylla",
+                     "kind":  "heroes",
+                     "name":  "Myrmidon - Scylla",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "myrmidon/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-30",
+                     "patch":  false,
+                     "psd1":  "mods/MyrmidonScylla/MyrmidonScylla.psd1",
+                     "icon":  "mods/MyrmidonScylla/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "MyrmidonScylla.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/MyrmidonScylla.zip",
+                                               "size":  22701137,
+                                               "sha256":  "cda40b0c6c753cf8b94471f07c31092ab696fd60f878a9b601f4e7539ad10bc4"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "MyrmidonScylla.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/MyrmidonScylla.html",
+                                                   "size":  25856501,
+                                                   "sha256":  "6a98b052b930e46e8c6880db46e740977795e53c77382f0ce89ad5aa079aacd8"
+                                               }
+                               },
+                     "source_sha256":  "2696cf6f09bc529528f7d43b277f6625fb425a5079b42ab5501f5448e73942d6",
+                     "updated":  "2026-12-30"
+                 },
+                 {
+                     "id":  "MyrmidonWalradon",
+                     "kind":  "heroes",
+                     "name":  "Myrmidon - Walradon",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "myrmidon/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-30",
+                     "patch":  false,
+                     "psd1":  "mods/MyrmidonWalradon/MyrmidonWalradon.psd1",
+                     "icon":  "mods/MyrmidonWalradon/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "MyrmidonWalradon.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/MyrmidonWalradon.zip",
+                                               "size":  16054233,
+                                               "sha256":  "4662aeae2fc3fc99b6fbb08f0dc9fec5290360daf98802fa35fcd4cd72ca6a30"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "MyrmidonWalradon.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/MyrmidonWalradon.html",
+                                                   "size":  14507999,
+                                                   "sha256":  "c7c61468b55a3cdbe3c9ce2296bfffad2d1aacc2170293ebc0987e8094275254"
+                                               }
+                               },
+                     "source_sha256":  "f8957c2e039a1eba227c212aa6a16519d6ed338ccb65e216797e08bfc6fdd053",
+                     "updated":  "2026-12-30"
+                 },
+                 {
                      "id":  "NightHoundCatnipNightHound",
                      "kind":  "heroes",
                      "name":  "Night Hound - Catnip Night Hound",
@@ -12656,6 +12780,130 @@
                                },
                      "source_sha256":  "8b29c4d7fc19112952dcb9904c7109d13f872ebc98bc7daa222a1dfeb90bc23f",
                      "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "SuccubusChastity",
+                     "kind":  "heroes",
+                     "name":  "Succubus - Chastity",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "succubus/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-30",
+                     "patch":  false,
+                     "psd1":  "mods/SuccubusChastity/SuccubusChastity.psd1",
+                     "icon":  "mods/SuccubusChastity/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "SuccubusChastity.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/SuccubusChastity.zip",
+                                               "size":  9388983,
+                                               "sha256":  "62bb4f3cfc72560f192a2b55392032f28a361be954e998bf30d9d3469f827051"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "SuccubusChastity.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/SuccubusChastity.html",
+                                                   "size":  18138178,
+                                                   "sha256":  "f44de33b5a74cfb280d68a57a616e996ec829af169f9d4ee59e87099b5f42ed0"
+                                               }
+                               },
+                     "source_sha256":  "0ecac19c6ad4e9a9db1af5923357dfc6d41ac9bf519bdc4bb33c3a52fd02b459",
+                     "updated":  "2026-12-30"
+                 },
+                 {
+                     "id":  "SuccubusCupid",
+                     "kind":  "heroes",
+                     "name":  "Succubus - Cupid",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "succubus/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-30",
+                     "patch":  false,
+                     "psd1":  "mods/SuccubusCupid/SuccubusCupid.psd1",
+                     "icon":  "mods/SuccubusCupid/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "SuccubusCupid.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/SuccubusCupid.zip",
+                                               "size":  9502951,
+                                               "sha256":  "625ed2e64c9a00b769ab0e7cc3dc37c5f5ff5f01ce2e7d3819c9c64e7b1ce5d8"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "SuccubusCupid.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/SuccubusCupid.html",
+                                                   "size":  15121313,
+                                                   "sha256":  "b6a35f56ff0e0bf17cdcf074b1ad3b0130d53fe116fc2707332b58e556e44fe5"
+                                               }
+                               },
+                     "source_sha256":  "5ee94068c292a1a9dc2bdb2605d3f93533eafde299c828ee191dea06841bc0a5",
+                     "updated":  "2026-12-30"
+                 },
+                 {
+                     "id":  "SuccubusHeadmistress",
+                     "kind":  "heroes",
+                     "name":  "Succubus - Headmistress",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "succubus/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-30",
+                     "patch":  false,
+                     "psd1":  "mods/SuccubusHeadmistress/SuccubusHeadmistress.psd1",
+                     "icon":  "mods/SuccubusHeadmistress/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "SuccubusHeadmistress.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/SuccubusHeadmistress.zip",
+                                               "size":  10596392,
+                                               "sha256":  "b0109dc8e1b391f9e11c88805c58a9ebf13753aeacdadfa2a87bb167d50e1efb"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "SuccubusHeadmistress.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/SuccubusHeadmistress.html",
+                                                   "size":  16949772,
+                                                   "sha256":  "47bb3f3cdcf630e8ad89effdf4e2964b01be1aec94fc12706ca2987bce6f4e52"
+                                               }
+                               },
+                     "source_sha256":  "b4c8832a4fe327da22d4f283bab5783ace0e4f846aadf8300f3025218d919164",
+                     "updated":  "2026-12-30"
+                 },
+                 {
+                     "id":  "SuccubusIncubus",
+                     "kind":  "heroes",
+                     "name":  "Succubus - Incubus",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "succubus/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-30",
+                     "patch":  false,
+                     "psd1":  "mods/SuccubusIncubus/SuccubusIncubus.psd1",
+                     "icon":  "mods/SuccubusIncubus/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "SuccubusIncubus.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/SuccubusIncubus.zip",
+                                               "size":  10039041,
+                                               "sha256":  "d552d26be09b3305f2fcd8c69f963b0bf760d4a2fadf9377d02fa7b0863d500c"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "SuccubusIncubus.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/SuccubusIncubus.html",
+                                                   "size":  17035236,
+                                                   "sha256":  "993de3fa50456ce09f195f9bb40cdfa796fd4b00824d62cc55c6da0d015610a8"
+                                               }
+                               },
+                     "source_sha256":  "39aa6857b17b47f394b6bcfc591d9b015b24bc1538312de4fbc64ab680140e03",
+                     "updated":  "2026-12-30"
                  },
                  {
                      "id":  "SwiftbladeCyberSamurai",
