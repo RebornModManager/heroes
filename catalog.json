@@ -1,6 +1,6 @@
 {
     "schema":  1,
-    "generated":  "2026-12-30T16:02:23+01:00",
+    "generated":  "2026-12-30T16:18:18+01:00",
     "repo":  "RebornModManager/heroes",
     "icons":  {
                   "asset":  "icons.zip",
@@ -11084,7 +11084,7 @@
                      "category":  "Hero",
                      "type":  "",
                      "group":  "rhapsody/base",
-                     "badge":  "test",
+                     "badge":  "",
                      "tested":  "",
                      "added":  "2026-12-29",
                      "patch":  false,
