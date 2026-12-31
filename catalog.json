@@ -1,12 +1,12 @@
 {
     "schema":  1,
-    "generated":  "2026-12-30T22:50:50+01:00",
+    "generated":  "2026-12-31T15:05:38+01:00",
     "repo":  "RebornModManager/heroes",
     "icons":  {
                   "asset":  "icons.zip",
                   "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/icons.zip",
-                  "size":  10454163,
-                  "sha256":  "cab9868f21dc2cc156954aff392a573783d3792e833315504e3b67ede5706723"
+                  "size":  10761373,
+                  "sha256":  "53ea63a71cdb8bd420f3202124e4ec3e44d056c305e8201a86cb18b86526de8c"
               },
     "mods":  [
                  {
@@ -537,6 +537,37 @@
                      "updated":  "2026-12-29"
                  },
                  {
+                     "id":  "ArachnaArachnabot",
+                     "kind":  "heroes",
+                     "name":  "Arachna - Arachnabot",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "arachna/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-30",
+                     "patch":  false,
+                     "psd1":  "mods/ArachnaArachnabot/ArachnaArachnabot.psd1",
+                     "icon":  "mods/ArachnaArachnabot/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "ArachnaArachnabot.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/ArachnaArachnabot.zip",
+                                               "size":  14484117,
+                                               "sha256":  "5e02100b0413afe41b9ac7833e30f5401266886cb4e419181b6f2ec5d696cb5c"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "ArachnaArachnabot.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/ArachnaArachnabot.html",
+                                                   "size":  14431339,
+                                                   "sha256":  "302d738feb697bf914f08682c34ba5bdda0d80f34983b21de993f13e8f7dc47c"
+                                               }
+                               },
+                     "source_sha256":  "97fdf30596328221bb813ab5c10435d9b16c010f6569c64a046cfdc9d95bd289",
+                     "updated":  "2026-12-31"
+                 },
+                 {
                      "id":  "ArachnaArachnae",
                      "kind":  "heroes",
                      "name":  "Arachna - Arachnae",
@@ -566,6 +597,99 @@
                                },
                      "source_sha256":  "b2eae89893a9ec3d262c9e03b2924c40c4ef721eb3b2b1ba78d9bc72ac4c96fd",
                      "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "ArachnaBlackWidow",
+                     "kind":  "heroes",
+                     "name":  "Arachna - Black Widow",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "arachna/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-30",
+                     "patch":  false,
+                     "psd1":  "mods/ArachnaBlackWidow/ArachnaBlackWidow.psd1",
+                     "icon":  "mods/ArachnaBlackWidow/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "ArachnaBlackWidow.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/ArachnaBlackWidow.zip",
+                                               "size":  9375140,
+                                               "sha256":  "83a59f31550ec5a2d84c4e5567e7ead95ef6d07417dba4ae66df275f8fcaf3f4"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "ArachnaBlackWidow.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/ArachnaBlackWidow.html",
+                                                   "size":  16312769,
+                                                   "sha256":  "9e0c5e47d3ceeb370bb29c53b9fed3d11f74e46ad6a1512351e330bde02a3212"
+                                               }
+                               },
+                     "source_sha256":  "85e81282c2f7357865cb6a3462f2e0b1acc3004af08bbf56d0de06113192c805",
+                     "updated":  "2026-12-31"
+                 },
+                 {
+                     "id":  "ArachnaBrassArachna",
+                     "kind":  "heroes",
+                     "name":  "Arachna - Brass Arachna",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "arachna/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-30",
+                     "patch":  false,
+                     "psd1":  "mods/ArachnaBrassArachna/ArachnaBrassArachna.psd1",
+                     "icon":  "mods/ArachnaBrassArachna/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "ArachnaBrassArachna.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/ArachnaBrassArachna.zip",
+                                               "size":  15780773,
+                                               "sha256":  "6e27ef9fe05d8969c203f9e9f025c3eeec3bda41103a01fef0645078de925f23"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "ArachnaBrassArachna.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/ArachnaBrassArachna.html",
+                                                   "size":  14914643,
+                                                   "sha256":  "32fd75c7e59ef7353767016176cb8898ec5cb13793f3d9fae699ee5f29ddc56b"
+                                               }
+                               },
+                     "source_sha256":  "008b97fe9d3f7823329e6e081037c50ee27c1720142f6df53e8ad534b908d46b",
+                     "updated":  "2026-12-31"
+                 },
+                 {
+                     "id":  "ArachnaRiftArachna",
+                     "kind":  "heroes",
+                     "name":  "Arachna - Rift Arachna",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "arachna/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-30",
+                     "patch":  false,
+                     "psd1":  "mods/ArachnaRiftArachna/ArachnaRiftArachna.psd1",
+                     "icon":  "mods/ArachnaRiftArachna/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "ArachnaRiftArachna.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/ArachnaRiftArachna.zip",
+                                               "size":  9559544,
+                                               "sha256":  "c1f95a44af3af65535e3b76f6357118935969f7f839fa2d8be62eedad091c323"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "ArachnaRiftArachna.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/ArachnaRiftArachna.html",
+                                                   "size":  15386415,
+                                                   "sha256":  "b33ed48cf1d45e23a041f7e95025b2ad110de6961b7e27ddc03b3d19bdf8406b"
+                                               }
+                               },
+                     "source_sha256":  "6f985060608e01340f91f1639be613125d48c984825b57746632ef037cdc4bb0",
+                     "updated":  "2026-12-31"
                  },
                  {
                      "id":  "ArachnaYokai",
@@ -1250,6 +1374,99 @@
                      "updated":  "2026-12-29"
                  },
                  {
+                     "id":  "BombardierBarrage",
+                     "kind":  "heroes",
+                     "name":  "Bombardier - Barrage",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "bombardier/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-31",
+                     "patch":  false,
+                     "psd1":  "mods/BombardierBarrage/BombardierBarrage.psd1",
+                     "icon":  "mods/BombardierBarrage/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "BombardierBarrage.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/BombardierBarrage.zip",
+                                               "size":  23653166,
+                                               "sha256":  "0a96d2210b4460dcbf40791f555d5bc2c38ff317f40c8ff9d24508a89277e8bb"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "BombardierBarrage.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/BombardierBarrage.html",
+                                                   "size":  21547078,
+                                                   "sha256":  "6ffc591ab7e088b182e4d6312f5702e0fe21a44688d5aa85bd5fc5e1db6e886f"
+                                               }
+                               },
+                     "source_sha256":  "8f2a7b03bdfbd30804f77e395e926bd33062787364970b3f8e1c693d276a9d1e",
+                     "updated":  "2026-12-31"
+                 },
+                 {
+                     "id":  "BombardierCannonBombardier",
+                     "kind":  "heroes",
+                     "name":  "Bombardier - Cannon Bombardier",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "bombardier/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-31",
+                     "patch":  false,
+                     "psd1":  "mods/BombardierCannonBombardier/BombardierCannonBombardier.psd1",
+                     "icon":  "mods/BombardierCannonBombardier/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "BombardierCannonBombardier.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/BombardierCannonBombardier.zip",
+                                               "size":  7345763,
+                                               "sha256":  "57db0aca4537360b424341d981cc5a25e343b4378b24922850ad34b5a9c92f23"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "BombardierCannonBombardier.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/BombardierCannonBombardier.html",
+                                                   "size":  13856677,
+                                                   "sha256":  "500b465a4b90aa131e8e19890523617b021d244327928a31d81432b871e0ca82"
+                                               }
+                               },
+                     "source_sha256":  "e385e5cf41be536feed098258e3351ba5d2edd924df89f1d6f8ec7819b8c4d3b",
+                     "updated":  "2026-12-31"
+                 },
+                 {
+                     "id":  "BombardierIceCreamBombardier",
+                     "kind":  "heroes",
+                     "name":  "Bombardier - Ice Cream Bombardier",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "bombardier/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-31",
+                     "patch":  false,
+                     "psd1":  "mods/BombardierIceCreamBombardier/BombardierIceCreamBombardier.psd1",
+                     "icon":  "mods/BombardierIceCreamBombardier/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "BombardierIceCreamBombardier.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/BombardierIceCreamBombardier.zip",
+                                               "size":  9338295,
+                                               "sha256":  "caf847a22ba0ffac9cd4776c8a2c3b24626b7b92a3113fd15e08f191a76aa01a"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "BombardierIceCreamBombardier.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/BombardierIceCreamBombardier.html",
+                                                   "size":  17574230,
+                                                   "sha256":  "2a4c6a4b9c5737fd8a33faa27447a267a13deb53f92eefacaf24d391b4e21d9a"
+                                               }
+                               },
+                     "source_sha256":  "476df06d2d91b9336522be2e75bd0e3efb48ae9fc3417875082ff362aa045da4",
+                     "updated":  "2026-12-31"
+                 },
+                 {
                      "id":  "BombardierOderrTheFieryViking",
                      "kind":  "heroes",
                      "name":  "Bombardier - Oderr the Fiery Viking",
@@ -1312,6 +1529,99 @@
                      "updated":  "2026-12-29"
                  },
                  {
+                     "id":  "BombardierSiamWarriorBombardier",
+                     "kind":  "heroes",
+                     "name":  "Bombardier - Siam Warrior Bombardier",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "bombardier/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-31",
+                     "patch":  false,
+                     "psd1":  "mods/BombardierSiamWarriorBombardier/BombardierSiamWarriorBombardier.psd1",
+                     "icon":  "mods/BombardierSiamWarriorBombardier/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "BombardierSiamWarriorBombardier.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/BombardierSiamWarriorBombardier.zip",
+                                               "size":  9415224,
+                                               "sha256":  "ba7cae33a9075fa93ea3d761140de7c8877dd00e0bbde0d7f32e2d4d1854c57f"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "BombardierSiamWarriorBombardier.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/BombardierSiamWarriorBombardier.html",
+                                                   "size":  20369020,
+                                                   "sha256":  "a35215f9e627279e0a2e4614c888d252e8d9a05c6c3c9d1ae3b9024f406e5755"
+                                               }
+                               },
+                     "source_sha256":  "1ee65334afbed57fc43825f83360621bd58b0d5ef3cc5ea28e15d2c2ca1c1592",
+                     "updated":  "2026-12-31"
+                 },
+                 {
+                     "id":  "BombardierYiPeng",
+                     "kind":  "heroes",
+                     "name":  "Bombardier - Yi Peng",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "bombardier/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-31",
+                     "patch":  false,
+                     "psd1":  "mods/BombardierYiPeng/BombardierYiPeng.psd1",
+                     "icon":  "mods/BombardierYiPeng/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "BombardierYiPeng.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/BombardierYiPeng.zip",
+                                               "size":  8862542,
+                                               "sha256":  "4c74856d5584dbb6fd829ab41537a379326af70b8e06ffeee9b06a9c27c6bdd4"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "BombardierYiPeng.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/BombardierYiPeng.html",
+                                                   "size":  18034748,
+                                                   "sha256":  "e08b72ebe521a0d526ccea7fdb7be537f2a935829ecd79af795ee57e346375ed"
+                                               }
+                               },
+                     "source_sha256":  "2e08632e4d9b250bf66dc974ee77d968458529cd1c3a26ab12aa29d9d2adc0bd",
+                     "updated":  "2026-12-31"
+                 },
+                 {
+                     "id":  "BombardierZeppelinBombardier",
+                     "kind":  "heroes",
+                     "name":  "Bombardier - Zeppelin Bombardier",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "bombardier/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-31",
+                     "patch":  false,
+                     "psd1":  "mods/BombardierZeppelinBombardier/BombardierZeppelinBombardier.psd1",
+                     "icon":  "mods/BombardierZeppelinBombardier/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "BombardierZeppelinBombardier.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/BombardierZeppelinBombardier.zip",
+                                               "size":  14385848,
+                                               "sha256":  "c7c8ac6e33e08ac38a270dc62a86f32de7cc9f34fbd0a323223dda37edaf6903"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "BombardierZeppelinBombardier.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/BombardierZeppelinBombardier.html",
+                                                   "size":  15176494,
+                                                   "sha256":  "07f51b674023ad0c0b9b0c3e7bdd7f9cd5fee4428257bfc9c05e75fb2aaa6b8d"
+                                               }
+                               },
+                     "source_sha256":  "cabf3df568a185f01ee6a9b80fa0e0cda4dbf5faabd8197bd328f5043112fdea",
+                     "updated":  "2026-12-31"
+                 },
+                 {
                      "id":  "BubblesAlpha",
                      "kind":  "heroes",
                      "name":  "Bubbles - ALPHA",
@@ -1343,6 +1653,130 @@
                      "updated":  "2026-12-29"
                  },
                  {
+                     "id":  "BubblesBigBoss",
+                     "kind":  "heroes",
+                     "name":  "Bubbles - Big Boss",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "bubbles/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-30",
+                     "patch":  false,
+                     "psd1":  "mods/BubblesBigBoss/BubblesBigBoss.psd1",
+                     "icon":  "mods/BubblesBigBoss/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "BubblesBigBoss.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/BubblesBigBoss.zip",
+                                               "size":  22769288,
+                                               "sha256":  "ca6f5bdfb71e65cabd9d8d745b47a0c2b19bc931fe9f37c33165aecb09df441a"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "BubblesBigBoss.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/BubblesBigBoss.html",
+                                                   "size":  18374523,
+                                                   "sha256":  "9d7ab97b6f0f464563a834273242663a65c5e39674ae22727201dfb769063dfb"
+                                               }
+                               },
+                     "source_sha256":  "d6755409670a0f43fdfefd51e02324e0621804f5765cb641b883c5b00a518cd0",
+                     "updated":  "2026-12-31"
+                 },
+                 {
+                     "id":  "BubblesBlackTortoise",
+                     "kind":  "heroes",
+                     "name":  "Bubbles - Black Tortoise",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "bubbles/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-30",
+                     "patch":  false,
+                     "psd1":  "mods/BubblesBlackTortoise/BubblesBlackTortoise.psd1",
+                     "icon":  "mods/BubblesBlackTortoise/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "BubblesBlackTortoise.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/BubblesBlackTortoise.zip",
+                                               "size":  9788634,
+                                               "sha256":  "033b3c175001856508fc5ddc2001f3a4433722c756b84e44fac882cd6f0c0858"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "BubblesBlackTortoise.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/BubblesBlackTortoise.html",
+                                                   "size":  22033535,
+                                                   "sha256":  "e069334d71d870d3e48be3321421e11260d0e228cc0bfa210acb47da727cdce8"
+                                               }
+                               },
+                     "source_sha256":  "68767c62323707e9069df7d05c16cb6ebcfbac3a468754c96f1d985a5b317d89",
+                     "updated":  "2026-12-31"
+                 },
+                 {
+                     "id":  "BubblesMisfitBubbles",
+                     "kind":  "heroes",
+                     "name":  "Bubbles - Misfit Bubbles",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "bubbles/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-30",
+                     "patch":  false,
+                     "psd1":  "mods/BubblesMisfitBubbles/BubblesMisfitBubbles.psd1",
+                     "icon":  "mods/BubblesMisfitBubbles/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "BubblesMisfitBubbles.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/BubblesMisfitBubbles.zip",
+                                               "size":  24233453,
+                                               "sha256":  "3204ccdae0b0fd6cd7fc585457c987941bdba677fccd98296a92ebe40fa12d7e"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "BubblesMisfitBubbles.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/BubblesMisfitBubbles.html",
+                                                   "size":  16237565,
+                                                   "sha256":  "c09f3c860698c0e14f783113eac0b06fa508492ec7ee751ec92cd4318d8a3b74"
+                                               }
+                               },
+                     "source_sha256":  "9e0c674cb81c4491a5eebfec83ef2cbe7873c84c31f50356c95c15eb44a94aa1",
+                     "updated":  "2026-12-31"
+                 },
+                 {
+                     "id":  "BubblesNinjaBubbles",
+                     "kind":  "heroes",
+                     "name":  "Bubbles - Ninja Bubbles",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "bubbles/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-30",
+                     "patch":  false,
+                     "psd1":  "mods/BubblesNinjaBubbles/BubblesNinjaBubbles.psd1",
+                     "icon":  "mods/BubblesNinjaBubbles/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "BubblesNinjaBubbles.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/BubblesNinjaBubbles.zip",
+                                               "size":  7342245,
+                                               "sha256":  "2fdcb0f6013e8ed85ba886f50ba227bf9fd87891e8bba2b1ae991e1b51d3084d"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "BubblesNinjaBubbles.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/BubblesNinjaBubbles.html",
+                                                   "size":  18785869,
+                                                   "sha256":  "b17e5c300b654cdfcef9efb8469503e60e2277c788b48b75f7d3f5accdafc049"
+                                               }
+                               },
+                     "source_sha256":  "c82e4517d54813dd856d70bf1dd4a855f2d230b08d89b510dda72bcbed1e675c",
+                     "updated":  "2026-12-31"
+                 },
+                 {
                      "id":  "BubblesNoppamas",
                      "kind":  "heroes",
                      "name":  "Bubbles - Noppamas Bubbles",
@@ -1372,6 +1806,37 @@
                                },
                      "source_sha256":  "ed5b3f9291e4227de7585a20dce528925f7b6adfaf5d0ce4d1efb0b17f1b2b7c",
                      "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "BubblesPlushieBubbles",
+                     "kind":  "heroes",
+                     "name":  "Bubbles - Plushie Bubbles",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "bubbles/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-30",
+                     "patch":  false,
+                     "psd1":  "mods/BubblesPlushieBubbles/BubblesPlushieBubbles.psd1",
+                     "icon":  "mods/BubblesPlushieBubbles/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "BubblesPlushieBubbles.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/BubblesPlushieBubbles.zip",
+                                               "size":  16910100,
+                                               "sha256":  "3640e6b6568eed1f317791466ea028658621fb62d6b66a1f437926d95f32783b"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "BubblesPlushieBubbles.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/BubblesPlushieBubbles.html",
+                                                   "size":  16278871,
+                                                   "sha256":  "4578db0c7b09018002d00499ce484f94ffaf1f03d26ca6db427010415cbfad8a"
+                                               }
+                               },
+                     "source_sha256":  "cdb98632b7d96354e04e6ec44fb8dc77b53fe9ccfd88e215452beb2548a20403",
+                     "updated":  "2026-12-31"
                  },
                  {
                      "id":  "BubblesSteamMage",
@@ -3079,6 +3544,99 @@
                      "updated":  "2026-12-29"
                  },
                  {
+                     "id":  "DoctorRepulsorAnunnaki",
+                     "kind":  "heroes",
+                     "name":  "Doctor Repulsor - Anunnaki",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "doctor_repulsor/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-30",
+                     "patch":  false,
+                     "psd1":  "mods/DoctorRepulsorAnunnaki/DoctorRepulsorAnunnaki.psd1",
+                     "icon":  "mods/DoctorRepulsorAnunnaki/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "DoctorRepulsorAnunnaki.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/DoctorRepulsorAnunnaki.zip",
+                                               "size":  20265684,
+                                               "sha256":  "5588ab7955fe1ba995997038ffe1b494082c08a03d009d7fbabbed272bea91da"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "DoctorRepulsorAnunnaki.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/DoctorRepulsorAnunnaki.html",
+                                                   "size":  34961448,
+                                                   "sha256":  "0b4306d6780f4411a864f059e3861c5b8c7735a3f4cf4361f47780c6167976b8"
+                                               }
+                               },
+                     "source_sha256":  "55eb6664dc9da49a32654b13ed368b51711f0dd240929e8b8c711fb770d86f79",
+                     "updated":  "2026-12-31"
+                 },
+                 {
+                     "id":  "DoctorRepulsorAscension",
+                     "kind":  "heroes",
+                     "name":  "Doctor Repulsor - Ascension Dr. Repulsor",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "doctor_repulsor/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-30",
+                     "patch":  false,
+                     "psd1":  "mods/DoctorRepulsorAscension/DoctorRepulsorAscension.psd1",
+                     "icon":  "mods/DoctorRepulsorAscension/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "DoctorRepulsorAscension.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/DoctorRepulsorAscension.zip",
+                                               "size":  16080712,
+                                               "sha256":  "fcc25eb82fee498fd36cef88a07ada0b4a0aa9b38e92ea2d3b9bc9ef83d2507a"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "DoctorRepulsorAscension.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/DoctorRepulsorAscension.html",
+                                                   "size":  23046067,
+                                                   "sha256":  "6677d4ead490280626ef0af428fe2fed56b3427466daf502bbfd4ec46ee5ff93"
+                                               }
+                               },
+                     "source_sha256":  "a6ab81caf0a2409c39418030c7a05915faf848554bf24abf63024af42d57c467",
+                     "updated":  "2026-12-31"
+                 },
+                 {
+                     "id":  "DoctorRepulsorDoctorFirecracker",
+                     "kind":  "heroes",
+                     "name":  "Doctor Repulsor - Doctor Firecracker",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "doctor_repulsor/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-30",
+                     "patch":  false,
+                     "psd1":  "mods/DoctorRepulsorDoctorFirecracker/DoctorRepulsorDoctorFirecracker.psd1",
+                     "icon":  "mods/DoctorRepulsorDoctorFirecracker/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "DoctorRepulsorDoctorFirecracker.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/DoctorRepulsorDoctorFirecracker.zip",
+                                               "size":  10173833,
+                                               "sha256":  "ad75feaa80a5601cddf01db433524a24caa1d7a6cdb189f37f6dbc5c4d4f745a"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "DoctorRepulsorDoctorFirecracker.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/DoctorRepulsorDoctorFirecracker.html",
+                                                   "size":  21722520,
+                                                   "sha256":  "731cdefb3bf66c295900124e54a505ec808b45c10049385af350ef8cb53f4091"
+                                               }
+                               },
+                     "source_sha256":  "34611641ee9aeda42eb27f012922e7880dc2243fc59e8d413c7939158864d0cc",
+                     "updated":  "2026-12-31"
+                 },
+                 {
                      "id":  "DoctorRepulsorDoctorGamer",
                      "kind":  "heroes",
                      "name":  "Doctor Repulsor - Doctor Gamer",
@@ -3110,6 +3668,37 @@
                      "updated":  "2026-12-29"
                  },
                  {
+                     "id":  "DoctorRepulsorGarnet",
+                     "kind":  "heroes",
+                     "name":  "Doctor Repulsor - Garnet",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "doctor_repulsor/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-30",
+                     "patch":  false,
+                     "psd1":  "mods/DoctorRepulsorGarnet/DoctorRepulsorGarnet.psd1",
+                     "icon":  "mods/DoctorRepulsorGarnet/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "DoctorRepulsorGarnet.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/DoctorRepulsorGarnet.zip",
+                                               "size":  9236533,
+                                               "sha256":  "daf48343de6e618be50fa2a25c459ea395379fdc830a5decb991ba849973399e"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "DoctorRepulsorGarnet.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/DoctorRepulsorGarnet.html",
+                                                   "size":  17336577,
+                                                   "sha256":  "a7b6a90559707e02366a64d966577920c083cfd16b9f45472a0cc52d8c08d334"
+                                               }
+                               },
+                     "source_sha256":  "31df668c700e73b2f232cd12c315d466f74d7de43f4eec257fdf01185374f00a",
+                     "updated":  "2026-12-31"
+                 },
+                 {
                      "id":  "DoctorRepulsorProfessorRepulsor",
                      "kind":  "heroes",
                      "name":  "Doctor Repulsor - Professor Repulsor",
@@ -3139,6 +3728,37 @@
                                },
                      "source_sha256":  "85980ed74a8fd52eea023b725eb97c0fe92620c6880b3bc7170731acddb091cf",
                      "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "DoctorRepulsorTesla",
+                     "kind":  "heroes",
+                     "name":  "Doctor Repulsor - Tesla the Mad Scientist",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "doctor_repulsor/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-30",
+                     "patch":  false,
+                     "psd1":  "mods/DoctorRepulsorTesla/DoctorRepulsorTesla.psd1",
+                     "icon":  "mods/DoctorRepulsorTesla/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "DoctorRepulsorTesla.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/DoctorRepulsorTesla.zip",
+                                               "size":  10328929,
+                                               "sha256":  "a76b7296b66fee0ac0ee4807911247788697f78893b3a0860159fe96d33b5e6e"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "DoctorRepulsorTesla.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/DoctorRepulsorTesla.html",
+                                                   "size":  18725294,
+                                                   "sha256":  "e4f49384d10f05d9fd42aaa7d2d5be329239576ecc5e4a32e675c7aeb73f5c37"
+                                               }
+                               },
+                     "source_sha256":  "565319ab3492634cb4bb57ce53f520a02f279bfafaa97d980d58b11106911a40",
+                     "updated":  "2026-12-31"
                  },
                  {
                      "id":  "DrunkenMasterDrunkenFool",
@@ -3815,12 +4435,12 @@
                                    "preview":  {
                                                    "asset":  "FaydeAscension.html",
                                                    "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/FaydeAscension.html",
-                                                   "size":  17231970,
-                                                   "sha256":  "2612e7e5ca8e0e898658f1e7ff818009ca26d13ab354ed86f567106feb57fb02"
+                                                   "size":  17232456,
+                                                   "sha256":  "35b0d9ddb1ef4edf223251b718d7ebee384c9360cf31a5c39da1d169d3931c66"
                                                }
                                },
-                     "source_sha256":  "3a58479ba7494863f6a4abd99bfd9e25d47cf2df66ca9d11d6c56614e7a2bc40",
-                     "updated":  "2026-12-29"
+                     "source_sha256":  "649c90abb650e34ae7c0064efe0b9b19bf0a11187fe4bc5f72713bd213d6b8de",
+                     "updated":  "2026-12-31"
                  },
                  {
                      "id":  "FaydeBloodshadow",
@@ -4627,6 +5247,192 @@
                                },
                      "source_sha256":  "72eddd25f46ecce737d5dff2c1bb034fd68a5b158a8cdb5424a3425f1ffcd5eb",
                      "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "GeminiCerberus",
+                     "kind":  "heroes",
+                     "name":  "Gemini - Cerberus",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "gemini/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-31",
+                     "patch":  false,
+                     "psd1":  "mods/GeminiCerberus/GeminiCerberus.psd1",
+                     "icon":  "mods/GeminiCerberus/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "GeminiCerberus.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/GeminiCerberus.zip",
+                                               "size":  23175300,
+                                               "sha256":  "f8ec83b044012e1e1fa99f69c2a0505c8b8b3b731a3ab3e82b0e5847941a8e84"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "GeminiCerberus.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/GeminiCerberus.html",
+                                                   "size":  16428930,
+                                                   "sha256":  "60f29c5eb590ba5ded4f3c3f3bde93630f210418da93a2c7692894bdf7f3708f"
+                                               }
+                               },
+                     "source_sha256":  "80c4494d956d81c1d17ac694d489960c8781afd6114c6a42b9d2ec3c0f85c904",
+                     "updated":  "2026-12-31"
+                 },
+                 {
+                     "id":  "GeminiFuLion",
+                     "kind":  "heroes",
+                     "name":  "Gemini - Fu Lion Gemini",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "gemini/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-30",
+                     "patch":  false,
+                     "psd1":  "mods/GeminiFuLion/GeminiFuLion.psd1",
+                     "icon":  "mods/GeminiFuLion/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "GeminiFuLion.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/GeminiFuLion.zip",
+                                               "size":  25550587,
+                                               "sha256":  "6aaeb496e403990166b4bd6e896a55e0f95f0584a8130acd2c6cd247721d65dd"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "GeminiFuLion.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/GeminiFuLion.html",
+                                                   "size":  16417511,
+                                                   "sha256":  "242094e22b18965562403fbca6a142229597788a13b3176d4ba375847085bce8"
+                                               }
+                               },
+                     "source_sha256":  "1691fc464fbd94ea273059e945baece1aecd166f7a8ca5d37daa82afee0ee2cd",
+                     "updated":  "2026-12-31"
+                 },
+                 {
+                     "id":  "GeminiLionOfSol",
+                     "kind":  "heroes",
+                     "name":  "Gemini - Lion of Sol",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "gemini/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-31",
+                     "patch":  false,
+                     "psd1":  "mods/GeminiLionOfSol/GeminiLionOfSol.psd1",
+                     "icon":  "mods/GeminiLionOfSol/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "GeminiLionOfSol.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/GeminiLionOfSol.zip",
+                                               "size":  29879187,
+                                               "sha256":  "9a2b23af925b4e4741a3200ca8c0dcfe1e0eb963628da55f8a4edec657e4edfb"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "GeminiLionOfSol.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/GeminiLionOfSol.html",
+                                                   "size":  17833366,
+                                                   "sha256":  "563b1ac155542d5ebb4aea31f38fe629b1a3f94d78f762690c37607303404803"
+                                               }
+                               },
+                     "source_sha256":  "e162c396b52408356edcec1194c1b2673f74f7c5dbc0c350d2cbe1f1df3f9728",
+                     "updated":  "2026-12-31"
+                 },
+                 {
+                     "id":  "GeminiMecha",
+                     "kind":  "heroes",
+                     "name":  "Gemini - Mecha Gemini",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "gemini/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-30",
+                     "patch":  false,
+                     "psd1":  "mods/GeminiMecha/GeminiMecha.psd1",
+                     "icon":  "mods/GeminiMecha/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "GeminiMecha.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/GeminiMecha.zip",
+                                               "size":  23275246,
+                                               "sha256":  "880a7bc57405ae52736a1d7b6b72dac0db670e252e9945b04ab892144873acb5"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "GeminiMecha.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/GeminiMecha.html",
+                                                   "size":  11895034,
+                                                   "sha256":  "d8f4f45991b82b2c1e59bc5d8c0d6b2900833cf1111ed8713833ed5c74027bf2"
+                                               }
+                               },
+                     "source_sha256":  "f8ff8ae668c609ba376d09fee338d815554d8f77b8639180720d60595f3792d5",
+                     "updated":  "2026-12-31"
+                 },
+                 {
+                     "id":  "GeminiNuriAndBryce",
+                     "kind":  "heroes",
+                     "name":  "Gemini - Nuri and Bryce",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "gemini/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-31",
+                     "patch":  false,
+                     "psd1":  "mods/GeminiNuriAndBryce/GeminiNuriAndBryce.psd1",
+                     "icon":  "mods/GeminiNuriAndBryce/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "GeminiNuriAndBryce.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/GeminiNuriAndBryce.zip",
+                                               "size":  20424008,
+                                               "sha256":  "e7f0ccd6df775da55285cff4bb158d801ec296f15f77c0e40dca8bc6203439c3"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "GeminiNuriAndBryce.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/GeminiNuriAndBryce.html",
+                                                   "size":  29190022,
+                                                   "sha256":  "a21ede97e8f320cb049754a23b9aa297a176822c9b32a1c491e3c4bb72e21625"
+                                               }
+                               },
+                     "source_sha256":  "f31685e46bd73e4fbeb8f229dcdae5169c5a14b32db7f1defffbe83e62744056",
+                     "updated":  "2026-12-31"
+                 },
+                 {
+                     "id":  "GeminiPanthera",
+                     "kind":  "heroes",
+                     "name":  "Gemini - Panthera Gemini",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "gemini/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-30",
+                     "patch":  false,
+                     "psd1":  "mods/GeminiPanthera/GeminiPanthera.psd1",
+                     "icon":  "mods/GeminiPanthera/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "GeminiPanthera.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/GeminiPanthera.zip",
+                                               "size":  23570711,
+                                               "sha256":  "1bb28d07ecff92b1c34dc9f328d7e07d7b375057fd4a49945be937c9b02ab61c"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "GeminiPanthera.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/GeminiPanthera.html",
+                                                   "size":  11867545,
+                                                   "sha256":  "dc67b3d7700c2c2c7cb1d3491fefc7aa2347509c8b1618e9fd61774c0a7c3237"
+                                               }
+                               },
+                     "source_sha256":  "57647a3fbe12d7bfceb9e19bc38bc71144af6beab2ba8d459d67db5acd3e1ef6",
+                     "updated":  "2026-12-31"
                  },
                  {
                      "id":  "GeomancerBasilisk",
@@ -11534,12 +12340,12 @@
                                    "preview":  {
                                                    "asset":  "RiptideYuletide.html",
                                                    "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/RiptideYuletide.html",
-                                                   "size":  17974436,
-                                                   "sha256":  "a5e707a7efdb4b1eeea02920ffd552ac53007c893d33acd999fa65e7112a5129"
+                                                   "size":  17979064,
+                                                   "sha256":  "e028e81f292f65ffce7d5d6dcd3e9a098545f2656f9b971d74bc589d07a3ddd8"
                                                }
                                },
-                     "source_sha256":  "7ac5a2959e2afc7eeb3d368fd2e81162f45a3731c44efb280080e35020857bdc",
-                     "updated":  "2026-12-29"
+                     "source_sha256":  "ac1bbeee9bfe2aaea6f635cdf997ccdcf5803f494fc4d2a8c14d437a3c6b0017",
+                     "updated":  "2026-12-31"
                  },
                  {
                      "id":  "SandWraithBlightWraith",
@@ -13154,6 +13960,68 @@
                      "updated":  "2026-12-29"
                  },
                  {
+                     "id":  "TempestDeconstructor",
+                     "kind":  "heroes",
+                     "name":  "Tempest - Deconstructor",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "tempest/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-31",
+                     "patch":  false,
+                     "psd1":  "mods/TempestDeconstructor/TempestDeconstructor.psd1",
+                     "icon":  "mods/TempestDeconstructor/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "TempestDeconstructor.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/TempestDeconstructor.zip",
+                                               "size":  10685323,
+                                               "sha256":  "9969255a31dd351c7cf917011ca4fba1607bc3bcc6de899703462971301c4f9b"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "TempestDeconstructor.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/TempestDeconstructor.html",
+                                                   "size":  16740395,
+                                                   "sha256":  "2934af25ff48cfebeb29fe07b76f331a0ffbaa4b509d1682a6b169e34f757aeb"
+                                               }
+                               },
+                     "source_sha256":  "04e9e0011ed282b130cf687c89b2e83e4750b42283f55113762b63571f2402ab",
+                     "updated":  "2026-12-31"
+                 },
+                 {
+                     "id":  "TempestEasterElemental",
+                     "kind":  "heroes",
+                     "name":  "Tempest - Easter Elemental",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "tempest/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-31",
+                     "patch":  false,
+                     "psd1":  "mods/TempestEasterElemental/TempestEasterElemental.psd1",
+                     "icon":  "mods/TempestEasterElemental/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "TempestEasterElemental.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/TempestEasterElemental.zip",
+                                               "size":  10177764,
+                                               "sha256":  "ff481bb8503ee138172bf4cab26fd3816bce093be314fdec124a366325bc5d7f"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "TempestEasterElemental.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/TempestEasterElemental.html",
+                                                   "size":  19854503,
+                                                   "sha256":  "77ceac7d779ac74363c14bd2543d750d7eedf681d1bf80feb609d9904f3ef631"
+                                               }
+                               },
+                     "source_sha256":  "689db2efd5c03ec2d068844dd5b6c443ac71879efdc8deb5d1e6fc9d16f76de1",
+                     "updated":  "2026-12-31"
+                 },
+                 {
                      "id":  "TempestElderRift",
                      "kind":  "heroes",
                      "name":  "Tempest - Elder Rift",
@@ -13183,6 +14051,161 @@
                                },
                      "source_sha256":  "c1c8d5cf4c9e254125ad58f5c6436677062a980d6374f60934849b38a849a775",
                      "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "TempestGoldenPoseidon",
+                     "kind":  "heroes",
+                     "name":  "Tempest - Golden Poseidon",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "tempest/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-31",
+                     "patch":  false,
+                     "psd1":  "mods/TempestGoldenPoseidon/TempestGoldenPoseidon.psd1",
+                     "icon":  "mods/TempestGoldenPoseidon/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "TempestGoldenPoseidon.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/TempestGoldenPoseidon.zip",
+                                               "size":  10225691,
+                                               "sha256":  "afd3c9557edd7321f52cfb6215fcd4523dfedfbf96f6aa760b72b27c7902053a"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "TempestGoldenPoseidon.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/TempestGoldenPoseidon.html",
+                                                   "size":  19087961,
+                                                   "sha256":  "cccdf8478549cfed0c5683563309313ef737e5e8d6ae43f3a2f23cb23e65a17c"
+                                               }
+                               },
+                     "source_sha256":  "848c96706005239e41d33f031059a59bef374d4ec7381e6dc6503a02d2e9f54f",
+                     "updated":  "2026-12-31"
+                 },
+                 {
+                     "id":  "TempestMysticTempest",
+                     "kind":  "heroes",
+                     "name":  "Tempest - Mystic Tempest",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "tempest/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-31",
+                     "patch":  false,
+                     "psd1":  "mods/TempestMysticTempest/TempestMysticTempest.psd1",
+                     "icon":  "mods/TempestMysticTempest/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "TempestMysticTempest.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/TempestMysticTempest.zip",
+                                               "size":  7077807,
+                                               "sha256":  "b361ad6cdc15708277808d830514379f140b6e62006e1e8dfea7fca9c6ff9cc3"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "TempestMysticTempest.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/TempestMysticTempest.html",
+                                                   "size":  16496313,
+                                                   "sha256":  "3ef1f66e8d547a78fb936e1f6484755c88b9f10ba160ffc59804dbba46d39a85"
+                                               }
+                               },
+                     "source_sha256":  "e3c74f51002caee2827b83cb85047c816505cd2f1010eb092350ddb864279d3d",
+                     "updated":  "2026-12-31"
+                 },
+                 {
+                     "id":  "TempestPhantomTempest",
+                     "kind":  "heroes",
+                     "name":  "Tempest - Phantom Tempest",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "tempest/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-31",
+                     "patch":  false,
+                     "psd1":  "mods/TempestPhantomTempest/TempestPhantomTempest.psd1",
+                     "icon":  "mods/TempestPhantomTempest/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "TempestPhantomTempest.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/TempestPhantomTempest.zip",
+                                               "size":  7708643,
+                                               "sha256":  "11e953923de2698ef3607b90cef1c1e815964b638320007db85b28e57117d7b3"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "TempestPhantomTempest.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/TempestPhantomTempest.html",
+                                                   "size":  14228443,
+                                                   "sha256":  "cba5f41874b12ad97e6461f02d75174f27da1311245678d55c0c2ba70f72075d"
+                                               }
+                               },
+                     "source_sha256":  "0101292928814ae1f1f73cbd2f0c5b8cd48f8ac3aa751e8a7c6bdac45cd6d9f0",
+                     "updated":  "2026-12-31"
+                 },
+                 {
+                     "id":  "TempestPoseidon",
+                     "kind":  "heroes",
+                     "name":  "Tempest - Poseidon",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "tempest/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-31",
+                     "patch":  false,
+                     "psd1":  "mods/TempestPoseidon/TempestPoseidon.psd1",
+                     "icon":  "mods/TempestPoseidon/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "TempestPoseidon.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/TempestPoseidon.zip",
+                                               "size":  10486666,
+                                               "sha256":  "bb24d3efac1d983b4a74f5879d91dfb68ca66c07a3ba5b8bb92f42e47ed3a27d"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "TempestPoseidon.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/TempestPoseidon.html",
+                                                   "size":  22862848,
+                                                   "sha256":  "06708e438d91b80da7f25708dda83189973deb4971864799ae7fef116b9bd2b9"
+                                               }
+                               },
+                     "source_sha256":  "d3133c037636c7124254c63bff3c1868b15b3b69ee89f9d9d15a171a7a15bb25",
+                     "updated":  "2026-12-31"
+                 },
+                 {
+                     "id":  "TempestSharkHunterPoseidon",
+                     "kind":  "heroes",
+                     "name":  "Tempest - Shark Hunter Poseidon",
+                     "description":  "Hero skin mod.",
+                     "category":  "Hero",
+                     "type":  "",
+                     "group":  "tempest/base",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-12-31",
+                     "patch":  false,
+                     "psd1":  "mods/TempestSharkHunterPoseidon/TempestSharkHunterPoseidon.psd1",
+                     "icon":  "mods/TempestSharkHunterPoseidon/icon.dds",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "TempestSharkHunterPoseidon.zip",
+                                               "url":  "https://github.com/RebornModManager/heroes/releases/download/mods/TempestSharkHunterPoseidon.zip",
+                                               "size":  11216882,
+                                               "sha256":  "2974f1eb148ea32ef64e8e254e23e3bf180fe9864548766a08b05a0c36d94bbc"
+                                           },
+                                   "preview":  {
+                                                   "asset":  "TempestSharkHunterPoseidon.html",
+                                                   "url":  "https://github.com/RebornModManager/heroes/releases/download/previews/TempestSharkHunterPoseidon.html",
+                                                   "size":  20873282,
+                                                   "sha256":  "c0f5b7ffd884786ad10ee317ee8cf985ec560f71e008f8b0a38d79dd5558ea41"
+                                               }
+                               },
+                     "source_sha256":  "d71b7f2c645d7f4680d48ac63fe9f42f2ca892ef012cc9e2944d41a09fec5ccf",
+                     "updated":  "2026-12-31"
                  },
                  {
                      "id":  "ThunderbringerDarkLightninglord",
