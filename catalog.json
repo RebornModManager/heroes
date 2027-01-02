@@ -1,6 +1,6 @@
 {
     "schema":  1,
-    "generated":  "2027-01-02T01:11:43+01:00",
+    "generated":  "2027-01-02T01:13:49+01:00",
     "repo":  "RebornModManager/heroes",
     "icons":  {
                   "asset":  "icons.zip",
@@ -13316,7 +13316,7 @@
                      "category":  "Hero",
                      "type":  "",
                      "group":  "soul_reaper/base",
-                     "badge":  "test",
+                     "badge":  "",
                      "tested":  "",
                      "added":  "2026-12-29",
                      "patch":  false,
